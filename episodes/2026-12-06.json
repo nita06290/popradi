@@ -1,0 +1,823 @@
+{
+ "id": "2026-12-06",
+ "date": "2026-12-06",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-06.mp3",
+ "duration": 371.2,
+ "generated_at": "2026-12-06T05:36:54.478891+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 13,
+    "ok": 13,
+    "prompt_tokens": 12669,
+    "output_tokens": 18157,
+    "thinking_tokens": 50081,
+    "errors": {}
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "印象派の“もう1つの魅力”を感じる企画展「オルセ…",
+   "start": 24.77,
+   "source_ids": [
+    "n9fee123e"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "【WEBセミナー開催のお知らせ】…",
+   "start": 58.17,
+   "source_ids": [
+    "n74c9de82"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "[写真]AWS、新設の非GPU基盤の大半にフラッ…",
+   "start": 92.12,
+   "source_ids": [
+    "n0350d0b1"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "杭州の開発者が8年間で60万行のコードを手書き…",
+   "start": 120.56,
+   "source_ids": [
+    "n3904e5a0"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "シェルブルック大学の研究者…",
+   "start": 147.43,
+   "source_ids": [
+    "nc12c34d2"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "国立新美術館にて”水の都ヴェネツィア”を彩った名…",
+   "start": 181.33,
+   "source_ids": [
+    "n45006982"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "生成AIの活用事例紹介 青森市で県内初「クロード…",
+   "start": 208.54,
+   "source_ids": [
+    "n8947c9a9"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "オープンソースAIプロジェクトStrataが51…",
+   "start": 234.37,
+   "source_ids": [
+    "n5bd63ff5"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "神秘的で不可思議な“あやしい”魅力…",
+   "start": 261.42,
+   "source_ids": [
+    "nc082231c"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "第50回千葉県移動美術館は12/12〜1/31…",
+   "start": 288.98,
+   "source_ids": [
+    "n25995994"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "野球報道写真展の内覧会で、自身が写った写真にサイ…",
+   "start": 320.97,
+   "source_ids": [
+    "nbd9f77e6"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 355.04,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "みなさんおはようございます！あさイチ ポプラジの時間です。ハルです。",
+   "reading": "みなさんおはようございます!あさイチ ポプラジの時間です。ハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.74
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラです！12月6日 日曜日、朝のおともに今日の気になるニュースをお届けします！",
+   "reading": "ソラです!12月6日 日曜日、朝のおともに今日の気になるニュースをお届けします!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 7.02,
+   "end": 13.42
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 13.7,
+   "end": 23.48
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。ウォーカープラスから。「印象派の“もう1つの魅力”を感じる企画展「オルセー美術館所蔵 印象派―室内をめぐる物語」が上野・国立西洋美術館にて開催中」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。ウォーカープラスから。印象派の“もう1つの魅力”を感じる企画展オルセー美術館所蔵 印象派―室内をめぐる物語が上野・国立西洋美術館にて開催中。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 24.77,
+   "end": 41.27
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 1,
+   "start": 41.55,
+   "end": 44.63
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 44.91,
+   "end": 48.21
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 48.49,
+   "end": 56.88
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。Infoseekから。「【WEBセミナー開催のお知らせ】 生成AI時代の『新・集患戦略』と『風評被害対策』～LLMO（AI検索最適化）から電子カルテ連携による評判管…」。",
+   "reading": "それから生成エーアイの話題です。Infoseekから。ダブリューイービーセミナー開催のお知らせ 生成エーアイ時代の新・集患戦略と風評被害対策~エルエルエムO(エーアイ検索最適化)から電子カルテ連携による評判管...。",
+   "emotion": "thinking",
+   "chapter": 2,
+   "start": 58.17,
+   "end": 77.03
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 2,
+   "start": 77.31,
+   "end": 79.07
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 79.35,
+   "end": 82.65
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 2,
+   "start": 82.93,
+   "end": 90.83
+  },
+  {
+   "speaker": "haru",
+   "text": "お次はクラウドの話題です。財経新聞から。「[写真]AWS、新設の非GPU基盤の大半にフラットネットワーク「RNG」―大規模AI学習は研究課題」。",
+   "reading": "お次はクラウドの話題です。財経新聞から。[写真]エーダブリューエス、新設の非ジーピーユー基盤の大半にフラットネットワークアールエヌジー―大規模エーアイ学習は研究課題。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 92.12,
+   "end": 105.49
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 3,
+   "start": 105.77,
+   "end": 107.53
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 107.81,
+   "end": 112.05
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 112.33,
+   "end": 119.27
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。BigGo ファイナンスから。「杭州の開発者が8年間で60万行のコードを手書き、オープンソースプロジェクトがGitHubでCUDAエコシステムを「複製」」。",
+   "reading": "続いては開発技術の話題です。BigGo ファイナンスから。杭州の開発者が8年間で60万行のコードを手書き、オープンソースプロジェクトがギットハブでシーユーディーエーエコシステムを複製。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 120.56,
+   "end": 134.28
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 4,
+   "start": 134.56,
+   "end": 136.46
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 136.74,
+   "end": 139.78
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 140.06,
+   "end": 146.14
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはデータサイエンスの話題です。QUANTUM BUSINESS MAGAZINE -から。「シェルブルック大学の研究者、最適化と機械学習のベンチマークのために10万量子ビット規模のフリーフェルミオン量子サロゲートを拡張」。",
+   "reading": "続いてはデータサイエンスの話題です。キューユーエーエヌティーユーM ビーユーエスアイエヌイーSS エムエージーエーゼットアイNE -から。シェルブルック大学の研究者、最適化と機械学習のベンチマークのために10万量子ビット規模のフリーフェルミオン量子サロゲートを拡張。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 147.43,
+   "end": 166.36
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 5,
+   "start": 166.64,
+   "end": 168.54
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 168.82,
+   "end": 171.86
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 5,
+   "start": 172.14,
+   "end": 180.04
+  },
+  {
+   "speaker": "haru",
+   "text": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。「国立新美術館にて”水の都ヴェネツィア”を彩った名画展」。",
+   "reading": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。国立新美術館にて”水の都ヴェネツィア”を彩った名画展。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 181.33,
+   "end": 191.19
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 6,
+   "start": 191.47,
+   "end": 194.55
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 194.83,
+   "end": 199.07
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 6,
+   "start": 199.35,
+   "end": 207.25
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては生成AIの話題です。デーリー東北から。「生成AIの活用事例紹介 青森市で県内初「クロード」交流会」。",
+   "reading": "続いては生成エーアイの話題です。デーリー東北から。生成エーアイの活用事例紹介 青森市で県内初クロード交流会。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 208.54,
+   "end": 218.2
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 218.48,
+   "end": 220.38
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 220.66,
+   "end": 224.9
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 7,
+   "start": 225.18,
+   "end": 233.08
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は開発技術の話題です。blockchain.newsから。「オープンソースAIプロジェクトStrataが51,592 GitHubスターで急成長」。",
+   "reading": "お次は開発技術の話題です。blockchエーアイn.newsから。オープンソースエーアイプロジェクトStrataが51,592 ギットハブスターで急成長。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 234.37,
+   "end": 245.66
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 245.94,
+   "end": 248.63
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 248.91,
+   "end": 251.95
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 8,
+   "start": 252.23,
+   "end": 260.13
+  },
+  {
+   "speaker": "haru",
+   "text": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。「神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館で「あやしい絵展」が開催」。",
+   "reading": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館であやしい絵展が開催。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 261.42,
+   "end": 274.65
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 9,
+   "start": 274.93,
+   "end": 278.01
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 278.29,
+   "end": 281.33
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 281.61,
+   "end": 287.69
+  },
+  {
+   "speaker": "haru",
+   "text": "それから、ジモはるから。「第50回千葉県移動美術館は12/12〜1/31、柏市郷土資料展示室で無料｜9:30〜17:00、帰りの最終は16:54」。",
+   "reading": "それから、ジモはるから。第50回千葉県移動美術館は12/12ー1/31、柏市郷土資料展示室で無料|9:30ー17:00、帰りの最終は16:54。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 288.98,
+   "end": 304.82
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 10,
+   "start": 305.1,
+   "end": 308.18
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 308.46,
+   "end": 311.5
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 10,
+   "start": 311.78,
+   "end": 319.68
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、西日本新聞meから。「野球報道写真展の内覧会で、自身が写った写真にサインする巨人・竹丸＝4日、東京都文京区の野球殿堂博物館 - 巨人・竹丸が報道写真展に…」。",
+   "reading": "最後は、西日本新聞meから。野球報道写真展の内覧会で、自身が写った写真にサインする巨人・竹丸=4日、東京都文京区の野球殿堂博物館 - 巨人・竹丸が報道写真展に...。",
+   "emotion": "thinking",
+   "chapter": 11,
+   "start": 320.97,
+   "end": 338.63
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 11,
+   "start": 338.91,
+   "end": 341.99
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 342.27,
+   "end": 345.57
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 11,
+   "start": 345.85,
+   "end": 353.75
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 355.04,
+   "end": 356.86
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 357.14,
+   "end": 361.32
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 361.6,
+   "end": 364.09
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 364.37,
+   "end": 367.66
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 367.94,
+   "end": 369.6
+  }
+ ],
+ "sources": [
+  {
+   "id": "n9fee123e",
+   "title": "印象派の“もう1つの魅力”を感じる企画展「オルセー美術館所蔵 印象派―室内をめぐる物語」が上野・国立西洋美術館にて開催中",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuWDkxXzJueFFldnRzWGhyN1RoSUhncWpQNmtLWWl3OWNyMGNlamJ5em5pXzB5Sl85RmItVXd1eThOellOMFZjS2dFMXpFZHo1eWQ0TmFNWl9kY01QMkFaNWVxeGx4RkZjS0xJQjVB?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T17:53:42+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「オルセー美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%82%BB%E3%83%BC%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「印象派」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E8%B1%A1%E6%B4%BE"
+    },
+    {
+     "source": "Wikipedia「国立西洋美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n74c9de82",
+   "title": "【WEBセミナー開催のお知らせ】 生成AI時代の『新・集患戦略』と『風評被害対策』～LLMO（AI検索最適化）から電子カルテ連携による評判管理まで～",
+   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42S0FzZTAwX1dZdnVuajZraGcxeG5UeXVidDh5OW5NY3FCRnB1eldYWF9ZYkIxSjV1WV9DZ1FJUTZiQS1PeVFNYkRXOTM1X1pfbTVFRWJOTl9IRFpESloxSEZCX01sOE9CSHRweTVkdFNvUQ?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-05T05:40:02+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「電子カルテ」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E3%82%AB%E3%83%AB%E3%83%86"
+    }
+   ]
+  },
+  {
+   "id": "n0350d0b1",
+   "title": "[写真]AWS、新設の非GPU基盤の大半にフラットネットワーク「RNG」―大規模AI学習は研究課題",
+   "source": "財経新聞",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jWEZiYmpuT2N5aElCdEdkc1gzLVExQTlNOWROZDZKYnBJZy1rZ1lCN054TW9Jbk52a0F5blE3TWFzVVlBdW9tWFFYSGNqQ2kyNktrNQ?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-05T23:39:00+09:00",
+   "related": [
+    "AWS、新設の非GPU基盤の大半にフラットネットワーク「RNG」―大規模AI学習は研究課題（財経新聞）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「Amazon Web Services」",
+     "url": "https://ja.wikipedia.org/wiki/Amazon_Web_Services"
+    },
+    {
+     "source": "Wikipedia「GPU」",
+     "url": "https://ja.wikipedia.org/wiki/GPU"
+    }
+   ]
+  },
+  {
+   "id": "n3904e5a0",
+   "title": "杭州の開発者が8年間で60万行のコードを手書き、オープンソースプロジェクトがGitHubでCUDAエコシステムを「複製」",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OWC1fVVNwRGZzb09LR1A0QUFhQVBsVEtybkJ6UkdmUElBMlI3RWV4VzYzSTVCdWJxMW1IT01pOXpqX2djTnNTQ3JjOG9DN1NFY1BsQWlHM0YyLVBDTFN4RGtFY0gycVdaclVJWnJ6TTc4X0lV?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-06T01:35:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「杭州市」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E5%B8%82"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    },
+    {
+     "source": "Wikipedia「CUDA」",
+     "url": "https://ja.wikipedia.org/wiki/CUDA"
+    }
+   ]
+  },
+  {
+   "id": "nc12c34d2",
+   "title": "シェルブルック大学の研究者、最適化と機械学習のベンチマークのために10万量子ビット規模のフリーフェルミオン量子サロゲートを拡張",
+   "source": "QUANTUM BUSINESS MAGAZINE -",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPM1cyZXdIelA3OWdXRDhIMkFndEtTWTM5X180M2czREpUeENSMzRQbGtDX2loaE10SHdyVFQ3VGN2WkRxOEV3LWFOWW8zTVczRnpjRzFEdEZzM2hxVTh3ZGRCSTVBQkZKUHF0aXUyZHN4dDh1Y2MwUDJQS2VKeVZrcHZmUjZHNnJKa0ZRY1JjeHV1Z3BZMGtGYTA4VVRCN0RyVFVsLVBoOXRiRVRaVi1Ma3A0eVN1b2FaTlFseTRicTE0RkVUcVM3QXd1WnVvNGF2alp6RU1reWE4Ylo2bl9nNGxjN2c5Mm1mNWpMQXlld2llcEE4R1hxS2hodmdqb3ltaU9YcEhzU1h2VEF2azdtZUZVUk1xUWRJTUVNeDg3TklmV0J5S1ZGTHEwSml0QUU5SGl6Q2t0LUhkVThTYW84YkNMeEtPckhiVllER1hMZWZuMHp6b09waDFFV2phcmd2Ri15WQ?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-05T14:13:40+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「量子ビット」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E3%83%93%E3%83%83%E3%83%88"
+    }
+   ]
+  },
+  {
+   "id": "n45006982",
+   "title": "国立新美術館にて”水の都ヴェネツィア”を彩った名画展",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IbDFIMF80alA2VEpWTF9xZ0ZENy1hMGNSRVNQSXVyR0F4ZkVvM252TE12cDgzQlJaemIzYzFTMG5TNjZ1SGYyR1A2X0JKZWJMQ0N0bVdpeWdLdHlZVDQtSElZMTVaZ2VLcFE4Vm4tT2ZwTm1YVEY1cXFR?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T23:35:09+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「国立新美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E6%96%B0%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「ヴェネツィア」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%8D%E3%83%84%E3%82%A3%E3%82%A2"
+    }
+   ]
+  },
+  {
+   "id": "n8947c9a9",
+   "title": "生成AIの活用事例紹介 青森市で県内初「クロード」交流会",
+   "source": "デーリー東北",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1OUpLelJfaUZQeWxOWHhyUV96Yk5VNjZ5LVZwYXlzU3hyNHZySTFwWnZiTEVqZ3pDUUFVLUxvQVI5YVNDcTlhczA0b3VmZmVJSTFJbWNaOUs?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-06T05:02:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「青森市」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E5%B8%82"
+    },
+    {
+     "source": "Wikipedia「Claude」",
+     "url": "https://ja.wikipedia.org/wiki/Claude"
+    }
+   ]
+  },
+  {
+   "id": "n5bd63ff5",
+   "title": "オープンソースAIプロジェクトStrataが51,592 GitHubスターで急成長",
+   "source": "blockchain.news",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YVFdSa3p1d0NZanZwaTVwaHVVblJKeWlYNjVyRHhHaXJQa3dIcWh1djRhaTlqYWRWVzVvcnM1bzZrZ2hVcURGWmZJeEhsd0pRSC0xZFdpMmpUTEtaT1lBbkN1NXNGSHBrY0lKaQ?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-05T23:52:46+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「オープンソース」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B9"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    }
+   ]
+  },
+  {
+   "id": "nc082231c",
+   "title": "神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館で「あやしい絵展」が開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50a0lDd1ZGWnBvbUx0SVlCekZnN3RYaGN2WFJUcTZodHZRYm5nR2p0WVFEcFRaUHBMWS1XT2hMUk9TdFpzdWV3NW9vNC05OHhtNVJSOUtfTTlJVkNmTkJhbF93Z3MtOC1CdDZRbGJR?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T22:17:31+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「千代田区」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA"
+    },
+    {
+     "source": "Wikipedia「東京国立近代美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n25995994",
+   "title": "第50回千葉県移動美術館は12/12〜1/31、柏市郷土資料展示室で無料｜9:30〜17:00、帰りの最終は16:54",
+   "source": "ジモはる",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jaHcySms1SlhjODg5OVhsaV9DTnFsOEZzV1dWY0pyVHJTVHBxZFVoLS11d0kyZG1JMFRsdXJRT0hXMTVxU0JfdE0tQkZfMkJ3dWtmRXZVTWI5UExycUhZMWNHbWZsTkE3OGFJ?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T20:30:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「柏市」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B8%82"
+    }
+   ]
+  },
+  {
+   "id": "nbd9f77e6",
+   "title": "野球報道写真展の内覧会で、自身が写った写真にサインする巨人・竹丸＝4日、東京都文京区の野球殿堂博物館 - 巨人・竹丸が報道写真展に 野球殿堂博物館で5日から開催 - 写真・画像(1/1)",
+   "source": "西日本新聞me",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoc3BlMUl4ZC1VdklGR0kzXzJ6NTY5dURWVzVsVl9TRE9mVXE3S3Nzb05YWklFUW1VU0RzcnhDTk9fOEdBVURFTDVycWVhMnFDNFRpSXdQSQ?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T16:00:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「文京区」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%AC%E5%8C%BA"
+    },
+    {
+     "source": "Wikipedia「読売ジャイアンツ」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AA%AD%E5%A3%B2%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%84"
+    }
+   ]
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}
