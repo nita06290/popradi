@@ -1,0 +1,831 @@
+{
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-09.mp3",
+ "duration": 343.82,
+ "generated_at": "2026-12-09T05:38:36.713653+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 13,
+    "ok": 13,
+    "prompt_tokens": 12536,
+    "output_tokens": 17503,
+    "thinking_tokens": 46984,
+    "errors": {}
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "【東京・南青山 根津美術館】2027年度展覧会ス…",
+   "start": 24.88,
+   "source_ids": [
+    "n46aab086"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "レイヤー分割&透明背景対応！最新画像生成AI「N…",
+   "start": 50.94,
+   "source_ids": [
+    "n42138a1f"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "EU、AWSとAzureを初のクラウド「ゲートキ…",
+   "start": 74.94,
+   "source_ids": [
+    "na02fd614"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "[ITmedia News] 「GitHub…",
+   "start": 103.78,
+   "source_ids": [
+    "n9674ba96"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "株式会社ワークアカデミー（noa出版）より『この…",
+   "start": 151.33,
+   "source_ids": [
+    "nb84f97ca"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "“ナンセンス絵本”長新太の企画展が…",
+   "start": 179.11,
+   "source_ids": [
+    "n21768369"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "福士蒼汰主演『ハイド＆シーク』…",
+   "start": 205.56,
+   "source_ids": [
+    "n4297fa0b"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "「Python 3.15.0」リリース ─…",
+   "start": 231.73,
+   "source_ids": [
+    "n34c300cf"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "光の表現 変遷たどる 東京 草間彌生美術館で展示",
+   "start": 255.05,
+   "source_ids": [
+    "n61c20fcc"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "社告：クリスタルツリーがXマス演出…",
+   "start": 280.6,
+   "source_ids": [
+    "nccdae7b1"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "円山応挙の展覧会グッズ、愛らしい子犬のお菓子缶や…",
+   "start": 305.34,
+   "source_ids": [
+    "n02b79786"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 327.66,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "みなさんおはようございます！あさイチ ポプラジの時間です。ハルです。",
+   "reading": "みなさんおはようございます!あさイチ ポプラジの時間です。ハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.74
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラです！12月9日 水曜日、朝のおともに今日の気になるニュースをお届けします！",
+   "reading": "ソラです!12月9日 水曜日、朝のおともに今日の気になるニュースをお届けします!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 7.02,
+   "end": 13.53
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 13.81,
+   "end": 23.59
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。Excite エキサイトから。「【東京・南青山 根津美術館】2027年度展覧会スケジュールのお知らせ」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。Excite エキサイトから。東京・南青山 根津美術館2027年度展覧会スケジュールのお知らせ。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 24.88,
+   "end": 37.0
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 37.28,
+   "end": 39.97
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 40.25,
+   "end": 43.29
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 43.57,
+   "end": 49.65
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては生成AIの話題です。Jetstreamから。「レイヤー分割&透明背景対応！最新画像生成AI「Nano Banana 3」発表」。",
+   "reading": "続いては生成エーアイの話題です。Jetstreamから。レイヤー分割&透明背景対応!最新画像生成エーアイNano Banana 3発表。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 50.94,
+   "end": 61.67
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 2,
+   "start": 61.95,
+   "end": 63.71
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 63.99,
+   "end": 67.29
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 67.57,
+   "end": 73.65
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはクラウドの話題です。BigGo ファイナンスから。「EU、AWSとAzureを初のクラウド「ゲートキーパー」に指定 6カ月の遵守期限開始、アマゾンは提訴準備」。",
+   "reading": "続いてはクラウドの話題です。BigGo ファイナンスから。イーユー、エーダブリューエスとアジュールを初のクラウドゲートキーパーに指定 6カ月の遵守期限開始、アマゾンは提訴準備。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 74.94,
+   "end": 88.33
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 3,
+   "start": 88.61,
+   "end": 91.69
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 91.97,
+   "end": 95.27
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 95.55,
+   "end": 102.49
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は開発技術の話題です。ITmedia NEWSから。「[ITmedia News] 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減…」。",
+   "reading": "お次は開発技術の話題です。ITmedia エヌイーダブリューエスから。[ITmedia News] ギットハブ Copilot導入企業、アイティーエンジニア新規採用が29%減 若手は約4割減...。",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 103.78,
+   "end": 120.74
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 121.02,
+   "end": 124.1
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明によると、米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor…",
+   "reading": "記事の説明によると、米マサチューセッツ工科大学(エムアイティー)とマイクロソフト Researchに所属する研究者らが発表した論文エーアイ-Assisted Programming and Labor...",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 124.38,
+   "end": 138.54
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 138.82,
+   "end": 141.86
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 4,
+   "start": 142.14,
+   "end": 150.04
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはデータサイエンスの話題です。ニコニコニュースから。「株式会社ワークアカデミー（noa出版）より『この1冊でわかる！データサイエンス＋AI』を発刊しました」。",
+   "reading": "続いてはデータサイエンスの話題です。ニコニコニュースから。株式会社ワークアカデミー(noa出版)よりこの1冊でわかる!データサイエンス+エーアイを発刊しました。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 151.33,
+   "end": 163.39
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 5,
+   "start": 163.67,
+   "end": 166.75
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 167.03,
+   "end": 170.07
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 170.35,
+   "end": 177.82
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。「“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 179.11,
+   "end": 190.03
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 6,
+   "start": 190.31,
+   "end": 193.39
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 193.67,
+   "end": 197.91
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 198.19,
+   "end": 204.27
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。山陽新聞から。「福士蒼汰主演『ハイド＆シーク』、生成AIによるカットを使用 “業務効率化”ではない理由を説明【コメント全文】」。",
+   "reading": "それから生成エーアイの話題です。山陽新聞から。福士蒼汰主演ハイド&シーク、生成エーアイによるカットを使用 “業務効率化”ではない理由を説明コメント全文。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 205.56,
+   "end": 218.46
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 218.74,
+   "end": 220.5
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 220.78,
+   "end": 224.08
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 224.36,
+   "end": 230.44
+  },
+  {
+   "speaker": "haru",
+   "text": "それから開発技術の話題です。ThinkITから。「「Python 3.15.0」リリース ─ 遅延インポートやfrozendictを導入」。",
+   "reading": "それから開発技術の話題です。ThinkITから。パイソン 3.15.0リリース ─ 遅延インポートやfrozendictを導入。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 231.73,
+   "end": 241.9
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 8,
+   "start": 242.18,
+   "end": 244.08
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 244.36,
+   "end": 247.4
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 247.68,
+   "end": 253.76
+  },
+  {
+   "speaker": "haru",
+   "text": "それから東京周辺の美術イベントの話題です。沖縄タイムス社から。「光の表現 変遷たどる 東京 草間彌生美術館で展示」。",
+   "reading": "それから東京周辺の美術イベントの話題です。沖縄タイムス社から。光の表現 変遷たどる 東京 草間彌生美術館で展示。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 255.05,
+   "end": 265.77
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 9,
+   "start": 266.05,
+   "end": 267.81
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 268.09,
+   "end": 271.13
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 9,
+   "start": 271.41,
+   "end": 279.31
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては、毎日新聞から。「社告：クリスタルツリーがXマス演出 箱根ガラスの森美術館 ／東京」。",
+   "reading": "続いては、毎日新聞から。社告:クリスタルツリーがXマス演出 箱根ガラスの森美術館 /東京。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 280.6,
+   "end": 289.31
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 10,
+   "start": 289.59,
+   "end": 291.35
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 291.63,
+   "end": 295.87
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 10,
+   "start": 296.15,
+   "end": 304.05
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、ファッションプレスから。「円山応挙の展覧会グッズ、愛らしい子犬のお菓子缶やぬいぐるみが東京・大阪に」。",
+   "reading": "最後は、ファッションプレスから。円山応挙の展覧会グッズ、愛らしい子犬のお菓子缶やぬいぐるみが東京・大阪に。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 305.34,
+   "end": 314.25
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 11,
+   "start": 314.53,
+   "end": 316.43
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 316.71,
+   "end": 320.01
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 320.29,
+   "end": 326.37
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 327.66,
+   "end": 329.48
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 329.76,
+   "end": 333.94
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 334.22,
+   "end": 336.71
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 336.99,
+   "end": 340.28
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 340.56,
+   "end": 342.22
+  }
+ ],
+ "sources": [
+  {
+   "id": "n46aab086",
+   "title": "【東京・南青山 根津美術館】2027年度展覧会スケジュールのお知らせ",
+   "source": "Excite エキサイト",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBadWtTQzBiQjhuOWFMbkdRdllwSXY3UlJTaFVFMFFkeTJLdTNlYlR6UkRBQ0Ftb0FVcFlGdmJZZDgtMXlkdExES2Z0TGZHdVUzdE43NVlBM0dOOGo2RFlfR0pHOFQ2RE9BY1RJWE1SenRmV2FQ?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-08T13:15:00+09:00",
+   "related": [
+    "【東京・南青山 根津美術館】2027年度展覧会スケジュールのお知らせ | 根津美術館のプレスリリース（PR TIMES）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「根津美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n42138a1f",
+   "title": "レイヤー分割&透明背景対応！最新画像生成AI「Nano Banana 3」発表",
+   "source": "Jetstream",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uY1ZxelRndjlUUXhDdHlFalN3UzJ2WnR2UEtxU1g4ZXEzY0ZLUUwybTRLZExadTlQaHgwYWwzbU5iWkRscW10X3hPZVJ2bUdNeTVMbDV5RGFVdWRFZDYwV3hUR182Zw?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-09T04:20:28+09:00",
+   "related": [
+    "グーグル画像生成AI「Nano Banana 3」登場間近か (アスキー)（Yahoo!ニュース）",
+    "グーグル画像生成AI「Nano Banana 3」登場間近か（ASCII.jp）"
+   ],
+   "notes": []
+  },
+  {
+   "id": "na02fd614",
+   "title": "EU、AWSとAzureを初のクラウド「ゲートキーパー」に指定 6カ月の遵守期限開始、アマゾンは提訴準備",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13NjZET29WLW85RFcxaDhVODJLdzNocXpTQTBQNTB3NHcwWU15NjlPd3ExV0g2WW9RWUc1VGYzTnU3RHBiSkl6R0htSVFTZm95bUE4amtJMkFaNHpaZ1hEakFXbTZNV3VOajIxR25wY3VZX2dW?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-08T23:25:00+09:00",
+   "related": [
+    "EUがAWSとAzureをクラウド初のゲートキーパーと確認、Amazonは提訴へ（Pasquale Pillitteri）",
+    "欧州委員会、AWSとAzureをクラウド初のゲートキーパーに指定 両社に6か月の猶予（ビジネス＋IT）（Yahoo!ニュース）",
+    "欧州委員会、AWSとAzureをクラウド初のゲートキーパーに指定 両社に6か月の猶予 (ビジネス＋IT)（Yahoo!ニュース）",
+    "EUのDMA管轄がクラウドに拡大、MicrosoftのAzureとAmazonのAWSをゲートキーパーに指定、6カ月以内のコンプライアンス遵守を要求（BigGo ファイナンス）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「欧州連合」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AC%A7%E5%B7%9E%E9%80%A3%E5%90%88"
+    },
+    {
+     "source": "Wikipedia「Amazon Web Services」",
+     "url": "https://ja.wikipedia.org/wiki/Amazon_Web_Services"
+    },
+    {
+     "source": "Wikipedia「Microsoft Azure」",
+     "url": "https://ja.wikipedia.org/wiki/Microsoft_Azure"
+    }
+   ]
+  },
+  {
+   "id": "n9674ba96",
+   "title": "[ITmedia News] 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析",
+   "source": "ITmedia NEWS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+   "topic": "開発技術",
+   "published_at": "2026-12-08T12:00:00+09:00",
+   "related": [
+    "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（Yahoo!ニュース）",
+    "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（Infoseek）",
+    "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（画像）（3/4枚目）（ITmedia）",
+    "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（画像）（2/4枚目）（ITmedia）",
+    "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減 若手は約4割減 MITとMicrosoftが5414社を分析（画像）（4/4枚目）（ITmedia）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「GitHub Copilot」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub_Copilot"
+    },
+    {
+     "source": "Wikipedia「マサチューセッツ工科大学」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B5%E3%83%81%E3%83%A5%E3%83%BC%E3%82%BB%E3%83%83%E3%83%84%E5%B7%A5%E7%A7%91%E5%A4%A7%E5%AD%A6"
+    },
+    {
+     "source": "Wikipedia「マイクロソフト」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88"
+    }
+   ]
+  },
+  {
+   "id": "nb84f97ca",
+   "title": "株式会社ワークアカデミー（noa出版）より『この1冊でわかる！データサイエンス＋AI』を発刊しました",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiLWRRNHkzdWZOU3VXRUVqaWF1bTVDdnpuRUxXZzdkN0p4T3BxaXltWFlpaUVBSHo5b1VialAySEx1QVlSTzFxVVpMb3gwUVRES3VGYXdqa2p6Y1hacWpoekQ5elJET0ZGaUw2blpGU0ctWjNhT1F6RnF4WQ?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-09T01:45:25+09:00",
+   "related": [
+    "ワークアカデミー、データサイエンスと生成AIを学ぶ新刊を発刊（Dellows News）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「ワークアカデミー」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%83%BC"
+    },
+    {
+     "source": "Wikipedia「データサイエンス」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9"
+    }
+   ]
+  },
+  {
+   "id": "n21768369",
+   "title": "“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvY1R1TTZ6eWk0UDRGbW5ydzFWWmVQeThBSURfaHZCdEJMODh3YlplV3MzZTVTb0NyNl9NbFhMNXJTTWg4c1NublBPU1ZfbFNDbmh5M19hR2hES3c3d0tZR1RfanNiU2ZN?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-08T07:20:13+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「長新太」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%96%B0%E5%A4%AA"
+    },
+    {
+     "source": "Wikipedia「ちひろ美術館・東京」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC"
+    }
+   ]
+  },
+  {
+   "id": "n4297fa0b",
+   "title": "福士蒼汰主演『ハイド＆シーク』、生成AIによるカットを使用 “業務効率化”ではない理由を説明【コメント全文】",
+   "source": "山陽新聞",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmpTVnZyNzdWQ0NPVi0xVFYxRUxnd3l1UEhXUUlRYUtUTTNlYVc4ZHZtUnAzU19tOTVaOHcwYW90eUJNaGR0MUpVeFhsT0VYN2FkeTY5dUF2R1FYM29odmJMZTRMVzhJOFU5SGF1WklMUFdCRmttdXZZNGhUYUNweUUzZnYwQQ?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-09T02:31:14+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「福士蒼汰」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%A3%AB%E8%92%BC%E6%B1%B0"
+    }
+   ]
+  },
+  {
+   "id": "n34c300cf",
+   "title": "「Python 3.15.0」リリース ─ 遅延インポートやfrozendictを導入",
+   "source": "ThinkIT",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DY1k2ODV3VVc5ZGhNbFVXcTJDcW1XUjVxVU9SdnA3bENGUEhLdTZfNjJud3JHOG5YRFJIUHNHeVFWaVpJQmZj?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-08T19:44:35+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「Python」",
+     "url": "https://ja.wikipedia.org/wiki/Python"
+    }
+   ]
+  },
+  {
+   "id": "n61c20fcc",
+   "title": "光の表現 変遷たどる 東京 草間彌生美術館で展示",
+   "source": "沖縄タイムス社",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lemI3M0ItR0U5aEZrNGdYbnU3N205UXZPYkFqS1h6T0w4SmViNFptSzlxYkhFaGJMMjRGOW1qX3JXa0JhSFI4T1JscDA3V2ZaSnhjdUJQb08xX3J1UFE?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-09T03:59:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「草間彌生美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「草間彌生」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F"
+    }
+   ]
+  },
+  {
+   "id": "nccdae7b1",
+   "title": "社告：クリスタルツリーがXマス演出 箱根ガラスの森美術館 ／東京",
+   "source": "毎日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tTjZGZi1mbUZMT0VMX3BEcnFteUFSVzM4cjdHTFZYVUpXYUJqbi1DdGRNRHJxWmVuanp6MTl2V0dtSnRrcjBETUprTEJJM19vTWdPcFlxS0Z4dXR6Z25GZkZBSDVGcWtI?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-09T02:01:47+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「箱根ガラスの森」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E6%A3%AE"
+    }
+   ]
+  },
+  {
+   "id": "n02b79786",
+   "title": "円山応挙の展覧会グッズ、愛らしい子犬のお菓子缶やぬいぐるみが東京・大阪に",
+   "source": "ファッションプレス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IdV8wYU5zemEyOFR1S2UwVDFWZElEUDdhVzJCQ0lPWTRKbHNnekdkZVZVSmhyNWt0eVg0ak81cXdFazdTUnlGUzlGWXJpWGFjZVpNcEsySEFuak9vVEhCQm5CTmoybTdn?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-08T20:45:30+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「円山応挙」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%B1%B1%E5%BF%9C%E6%8C%99"
+    }
+   ]
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}
