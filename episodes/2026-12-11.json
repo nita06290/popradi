@@ -1,0 +1,821 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-11.mp3",
+ "duration": 356.1,
+ "generated_at": "2026-12-11T06:03:38.083634+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 13,
+    "ok": 13,
+    "prompt_tokens": 12367,
+    "output_tokens": 17807,
+    "thinking_tokens": 39269,
+    "errors": {}
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "印象派の“もう1つの魅力”を感じる企画展「オルセ…",
+   "start": 23.11,
+   "source_ids": [
+    "nc6f344e6"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "生成AIが挙げるクラウド会計ソフト…",
+   "start": 52.98,
+   "source_ids": [
+    "nc5a8b86a"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "AWS、Claudeを顧客データセンターで利用可…",
+   "start": 80.18,
+   "source_ids": [
+    "na383a253"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "経理チームの Claude Code 環境を…",
+   "start": 106.19,
+   "source_ids": [
+    "n0cc976a3"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "量子機械学習を「試せるもの」に。",
+   "start": 137.25,
+   "source_ids": [
+    "n0e9fe65b"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "コシノヒロコ過去最大規模の展覧会が東京都現代美術…",
+   "start": 168.19,
+   "source_ids": [
+    "n7de1de33"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "＜製造業界における営業ツール・マーケティングツー…",
+   "start": 198.43,
+   "source_ids": [
+    "ne9bd0239"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "米議会、超党派でTRACE法案を提出―GitHu…",
+   "start": 234.26,
+   "source_ids": [
+    "n38f2530b"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "府中市美術館で企画展「郵便と／の美術」開催…",
+   "start": 262.92,
+   "source_ids": [
+    "nb5a2d332"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "【ボクらの維新通信社 連載】東京都写真美術館で幕…",
+   "start": 289.62,
+   "source_ids": [
+    "n465ddb3c"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "夢二 新しい顔 最大級の回顧展…東京国立近代美術…",
+   "start": 313.86,
+   "source_ids": [
+    "n8b96f234"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 339.94,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "おはようございます！あさイチ ポプラジ、パーソナリティのハルです。",
+   "reading": "おはようございます!あさイチ ポプラジ、パーソナリティのハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.35
+  },
+  {
+   "speaker": "sora",
+   "text": "おはようございまーす、ソラです！今日もニュースをゆるっとチェックしていきましょう！",
+   "reading": "おはようございまーす、ソラです!今日もニュースをゆるっとチェックしていきましょう!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 6.63,
+   "end": 11.76
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 12.04,
+   "end": 21.82
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。ウォーカープラスから。「印象派の“もう1つの魅力”を感じる企画展「オルセー美術館所蔵 印象派―室内をめぐる物語」が上野・国立西洋美術館にて開催中」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。ウォーカープラスから。印象派の“もう1つの魅力”を感じる企画展オルセー美術館所蔵 印象派―室内をめぐる物語が上野・国立西洋美術館にて開催中。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 23.11,
+   "end": 39.61
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 1,
+   "start": 39.89,
+   "end": 42.01
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 42.29,
+   "end": 45.33
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 45.61,
+   "end": 51.69
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては生成AIの話題です。ニコニコニュースから。「生成AIが挙げるクラウド会計ソフト、1位はfreee会計（出現率93.6％）」。",
+   "reading": "続いては生成エーアイの話題です。ニコニコニュースから。生成エーアイが挙げるクラウド会計ソフト、1位はfreee会計(出現率93.6%)。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 52.98,
+   "end": 64.64
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 64.92,
+   "end": 67.61
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 67.89,
+   "end": 71.19
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、生成AIの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、生成エーアイの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 71.47,
+   "end": 78.89
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはクラウドの話題です。日経クロステックから。「AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用」。",
+   "reading": "続いてはクラウドの話題です。日経クロステックから。エーダブリューエス、クロードを顧客データセンターで利用可能に エーアイ基盤を構築・運用。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 80.18,
+   "end": 91.13
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 91.41,
+   "end": 94.1
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 94.38,
+   "end": 97.68
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 97.96,
+   "end": 104.9
+  },
+  {
+   "speaker": "haru",
+   "text": "それから開発技術の話題です。Howl.Linkから。「経理チームの Claude Code 環境を、GitHub ではなく Google ドライブで運用する例（freee）｜ぎー」。",
+   "reading": "それから開発技術の話題です。Howl.Linkから。経理チームの クロード Code 環境を、ギットハブ ではなく グーグル ドライブで運用する例(freee)|ぎー。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 106.19,
+   "end": 120.29
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 120.57,
+   "end": 123.26
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 123.54,
+   "end": 127.78
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 4,
+   "start": 128.06,
+   "end": 135.96
+  },
+  {
+   "speaker": "haru",
+   "text": "お次はデータサイエンスの話題です。IPA 独立行政法人 情報処理推進機構から。「量子機械学習を「試せるもの」に。社会人3人が未踏で挑んだLeanQML開発」。",
+   "reading": "お次はデータサイエンスの話題です。アイピーエー 独立行政法人 情報処理推進機構から。量子機械学習を試せるものに。社会人3人が未踏で挑んだLeanQML開発。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 137.25,
+   "end": 151.27
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 5,
+   "start": 151.55,
+   "end": 154.63
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 154.91,
+   "end": 159.15
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 159.43,
+   "end": 166.9
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。ファッションプレスから。「コシノヒロコ過去最大規模の展覧会が東京都現代美術館で、約400点の洋服や絵画作品」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。ファッションプレスから。コシノヒロコ過去最大規模の展覧会が東京都現代美術館で、約400点の洋服や絵画作品。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 168.19,
+   "end": 180.59
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 6,
+   "start": 180.87,
+   "end": 183.95
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 184.23,
+   "end": 188.47
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 188.75,
+   "end": 197.14
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は生成AIの話題です。RBB TODAYから。「＜製造業界における営業ツール・マーケティングツールの利用実態を調査＞ 生成AIが利用率（63.5％）・役立ち度（87.2％）で初の2冠達成！…」。",
+   "reading": "お次は生成エーアイの話題です。アールビービー ティーオーディーエーワイから。<製造業界における営業ツール・マーケティングツールの利用実態を調査> 生成エーアイが利用率(63.5%)・役立ち度(87.2%)で初の2冠達成!...。",
+   "emotion": "thinking",
+   "chapter": 7,
+   "start": 198.43,
+   "end": 220.05
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 220.33,
+   "end": 222.09
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 222.37,
+   "end": 226.61
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 226.89,
+   "end": 232.97
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は開発技術の話題です。BigGo ファイナンスから。「米議会、超党派でTRACE法案を提出―GitHubとHugging Face、オープンソースAIのダウンロードに実名確認を要求へ」。",
+   "reading": "お次は開発技術の話題です。BigGo ファイナンスから。米議会、超党派でティーアールエーシーイー法案を提出―ギットハブとHugging Face、オープンソースエーアイのダウンロードに実名確認を要求へ。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 234.26,
+   "end": 249.77
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 8,
+   "start": 250.05,
+   "end": 251.95
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 252.23,
+   "end": 255.27
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 255.55,
+   "end": 261.63
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては東京周辺の美術イベントの話題です。AXISから。「府中市美術館で企画展「郵便と／の美術」開催 切手やポスター、ポストからひもとく郵便と美術の関係」。",
+   "reading": "続いては東京周辺の美術イベントの話題です。エーエックスアイエスから。府中市美術館で企画展郵便と/の美術開催 切手やポスター、ポストからひもとく郵便と美術の関係。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 262.92,
+   "end": 276.47
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 9,
+   "start": 276.75,
+   "end": 278.65
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 278.93,
+   "end": 281.97
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 282.25,
+   "end": 288.33
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は、ウォーカープラスから。「【ボクらの維新通信社 連載】東京都写真美術館で幕末から明治の貴重な写真展を開催中!」。",
+   "reading": "お次は、ウォーカープラスから。ボクらの維新通信社 連載東京都写真美術館で幕末から明治の貴重な写真展を開催中!。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 289.62,
+   "end": 299.27
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 10,
+   "start": 299.55,
+   "end": 302.63
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 302.91,
+   "end": 306.21
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 306.49,
+   "end": 312.57
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、読売新聞から。「夢二 新しい顔 最大級の回顧展…東京国立近代美術館」。",
+   "reading": "最後は、読売新聞から。夢二 新しい顔 最大級の回顧展...東京国立近代美術館。",
+   "emotion": "thinking",
+   "chapter": 11,
+   "start": 313.86,
+   "end": 322.98
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 323.26,
+   "end": 325.95
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 326.23,
+   "end": 330.47
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 11,
+   "start": 330.75,
+   "end": 338.65
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 339.94,
+   "end": 341.76
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 342.04,
+   "end": 346.22
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 346.5,
+   "end": 348.99
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 349.27,
+   "end": 352.56
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 352.84,
+   "end": 354.5
+  }
+ ],
+ "sources": [
+  {
+   "id": "nc6f344e6",
+   "title": "印象派の“もう1つの魅力”を感じる企画展「オルセー美術館所蔵 印象派―室内をめぐる物語」が上野・国立西洋美術館にて開催中",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1udUxGcUJSOVVZOURPNkxtck9wZl9hN24tSWtRR2EyMFNsWDNhenN6a2twMU5OektFTkhQclpjS1lKZTdGWm9oYTAtLW4xbC1XcUdCbWM4cjQwRExYcnZybkEyNC1WY2ZRTE9nZmV3?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-10T16:05:10+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「印象派」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E8%B1%A1%E6%B4%BE"
+    },
+    {
+     "source": "Wikipedia「オルセー美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%82%BB%E3%83%BC%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「国立西洋美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "nc5a8b86a",
+   "title": "生成AIが挙げるクラウド会計ソフト、1位はfreee会計（出現率93.6％）",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFZ3k1VlVNWWMzTkl3clhPQ0I4aTBhRjNJbDNKdnk0a2tFTW5pRDBpc1BISUJGdXJWa2hQanlvaTFUVzY2LVFLMG55a2tEVWdRbkUtbzRVbThzbF95R0tERzFWMlpGbjVRaXI5SC1zT3dPb1BhekE?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-11T05:30:11+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「Freee」",
+     "url": "https://ja.wikipedia.org/wiki/Freee"
+    }
+   ]
+  },
+  {
+   "id": "na383a253",
+   "title": "AWS、Claudeを顧客データセンターで利用可能に AI基盤を構築・運用",
+   "source": "日経クロステック",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUUxSHp2emlUanFOMTk5Ry0zTHBYQ2hrQjNZQW1lY1lKSVJIR3NxX21hLW56N1ZFRGI4ZWhOaWloV1V1em4zVG5lRU1Zck9SYWEwQ19mdXVja0I5Vm8wUFprU2ZUS182d3Vadm9ISlhDQU51ZnlKdTNzSFp3M2hTODNZTWVHTE43QnFmZlp1Q1AycWJiLXJIbWNB?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-11T05:00:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「Amazon Web Services」",
+     "url": "https://ja.wikipedia.org/wiki/Amazon_Web_Services"
+    },
+    {
+     "source": "Wikipedia「Claude」",
+     "url": "https://ja.wikipedia.org/wiki/Claude"
+    }
+   ]
+  },
+  {
+   "id": "n0cc976a3",
+   "title": "経理チームの Claude Code 環境を、GitHub ではなく Google ドライブで運用する例（freee）｜ぎー",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PbmFiWVZTd09ZWDVtX21fdG9JNzNYanNfOFE4eDJTY3F4MHZaeDNpWjBmLWIzZ1VKejdB?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-11T00:48:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「Claude」",
+     "url": "https://ja.wikipedia.org/wiki/Claude"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    },
+    {
+     "source": "Wikipedia「Google ドライブ」",
+     "url": "https://ja.wikipedia.org/wiki/Google_%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96"
+    }
+   ]
+  },
+  {
+   "id": "n0e9fe65b",
+   "title": "量子機械学習を「試せるもの」に。社会人3人が未踏で挑んだLeanQML開発",
+   "source": "IPA 独立行政法人 情報処理推進機構",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wajJYOFpEWFhJNF9XS294Q2hXNHU1UG9meTA0UEZfeFloVFlsa19ldUxjdlBnZ3ZHOEZueXpocVdzLVhhQlhTQUFGZ25xTURmUkcyRWxNUmR5V3RBbDNNX01xVXVVMDFnTkxBTjQwRDd2UW1FSXc?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-10T16:10:34+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「量子機械学習」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92"
+    },
+    {
+     "source": "Wikipedia「未踏事業」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%AA%E8%B8%8F%E4%BA%8B%E6%A5%AD"
+    }
+   ]
+  },
+  {
+   "id": "n7de1de33",
+   "title": "コシノヒロコ過去最大規模の展覧会が東京都現代美術館で、約400点の洋服や絵画作品",
+   "source": "ファッションプレス",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vdXNoc1hzb0ViTEk2ZUh6MTZfdVI0eUMwTFE2ZmhTOUFWck92VXBIS085cEJ4RVI0aFNFUW45WTJWWTFwSFlCaktrWmFwTElSSzJV?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-10T11:12:35+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「コシノヒロコ」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B7%E3%83%8E%E3%83%92%E3%83%AD%E3%82%B3"
+    },
+    {
+     "source": "Wikipedia「東京都現代美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "ne9bd0239",
+   "title": "＜製造業界における営業ツール・マーケティングツールの利用実態を調査＞ 生成AIが利用率（63.5％）・役立ち度（87.2％）で初の2冠達成！ MA利用者の約4割が抱える「一部機能のみ利用」の打開策とは",
+   "source": "RBB TODAY",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NUzRGZ29VSVZQU0JsS2NaRGhLWlAxQV92czlQd3c5djJSc19oZmxtME1VbGJlRVBJOFpHd3NCZ2p6VGFpTnZtVWtzNURaZy05RGRfNjNkZG5BVng0dHIyUkFsTXJaZnRFWjc3Q1J2bFV6TVJ1azJWUQ?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-11T05:10:02+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「マーケティングオートメーション」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    }
+   ]
+  },
+  {
+   "id": "n38f2530b",
+   "title": "米議会、超党派でTRACE法案を提出―GitHubとHugging Face、オープンソースAIのダウンロードに実名確認を要求へ",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fN3Q2bk5kSVdzVjR2eExENVZ5cmRGOUlfVF9yTklCTmlFV0F3cEppOTZtNWM1LWhzX3EzWWZjclYzejRUNVdCaUpza0JyX0NmWDd1dkRGbml5bGstNXlkZk5LMnh4OVFhenZMOFZGSS1pb3Vt?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-10T20:35:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    },
+    {
+     "source": "Wikipedia「Hugging Face」",
+     "url": "https://ja.wikipedia.org/wiki/Hugging_Face"
+    }
+   ]
+  },
+  {
+   "id": "nb5a2d332",
+   "title": "府中市美術館で企画展「郵便と／の美術」開催 切手やポスター、ポストからひもとく郵便と美術の関係",
+   "source": "AXIS",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KMzNQWGZLaHJMSGhEZlN2Wkpfd0EzUzJhQVJid0ZBanlFcFdwamFKRzVCblNpNm9KeFBhc0FhZzdXT2lxbmRjUmIxODUxbDZlZTFLQl8zZ1ZfSGN4?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-10T10:00:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「府中市美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n465ddb3c",
+   "title": "【ボクらの維新通信社 連載】東京都写真美術館で幕末から明治の貴重な写真展を開催中!",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kc0F3ZEF2bEQxV3hOUERCZUs2WHJZRDBLSmp3ZWtNc0VwUGNySUY4VWJHUGNsMnI1QkVTUTNubGphMXExOWVLeEFnMGlMMXQxbFBQbkR0Tmtjc1NVbWQyRnlRa2pMS2ZNR2dLQW1mTzRORkxJS1hXaWJscw?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-10T08:26:13+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「東京都写真美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%86%99%E7%9C%9F%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「幕末」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%95%E6%9C%AB"
+    }
+   ]
+  },
+  {
+   "id": "n8b96f234",
+   "title": "夢二 新しい顔 最大級の回顧展…東京国立近代美術館",
+   "source": "読売新聞",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmUUtIZTB4em9WeHBGNW9GaGNISjREMktDcjNNc2t0M2ttanprVjhwdlBOc1I3V0hqOGdacTBORnhuUzRBbk1UUmJRUDdxMmFWblpmcWJSOEh5YkFnMnE3Mk5FZ3FfYWdpaFZ4eXd3?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-11T05:00:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「竹久夢二」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C"
+    },
+    {
+     "source": "Wikipedia「東京国立近代美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}
