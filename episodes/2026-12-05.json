@@ -1,0 +1,792 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-05.mp3",
+ "duration": 357.46,
+ "generated_at": "2026-12-05T05:40:07.186475+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 13,
+    "ok": 13,
+    "prompt_tokens": 11881,
+    "output_tokens": 17754,
+    "thinking_tokens": 47270,
+    "errors": {}
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "ポーラ美術館でオリヴァー・ビア展…",
+   "start": 24.82,
+   "source_ids": [
+    "n5643fadc"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "「AIに挙げられなければ、選ばれない」時代へ。",
+   "start": 54.71,
+   "source_ids": [
+    "nfe680e48"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "AWS IAM、AIエージェントとワークロード向…",
+   "start": 84.1,
+   "source_ids": [
+    "ne99a4c67"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "「Pythonは今年も2位」…",
+   "start": 112.49,
+   "source_ids": [
+    "n7c931038"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "Rishabh Pande |…",
+   "start": 142.91,
+   "source_ids": [
+    "na712cb8b"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "今週末12月4日・5日に開幕の美術展…",
+   "start": 167.57,
+   "source_ids": [
+    "n7bd45447"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "新東通信、「スキンケア商品選択における生成AIの…",
+   "start": 199.86,
+   "source_ids": [
+    "nd99c62fd"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "『GTA6』無断PC移植問題…",
+   "start": 225.15,
+   "source_ids": [
+    "n2ed2cd8b"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "【12月に行きたい展覧会】上野の森美術館「シンシ…",
+   "start": 255.57,
+   "source_ids": [
+    "n2b6fd98b"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "森美術館、2027年4月より展覧会「世界はあそび…",
+   "start": 283.86,
+   "source_ids": [
+    "n5f40e03c"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "展覧会「デュフィ展」東京都美術館で2027年開催…",
+   "start": 314.34,
+   "source_ids": [
+    "n959b8845"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 341.3,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "みなさんおはようございます！あさイチ ポプラジの時間です。ハルです。",
+   "reading": "みなさんおはようございます!あさイチ ポプラジの時間です。ハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.74
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラです！12月5日 土曜日、朝のおともに今日の気になるニュースをお届けします！",
+   "reading": "ソラです!12月5日 土曜日、朝のおともに今日の気になるニュースをお届けします!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 7.02,
+   "end": 13.47
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 13.75,
+   "end": 23.53
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。Yahoo!ニュースから。「ポーラ美術館でオリヴァー・ビア展、開館25周年の近現代美術展など。2027年の企画展スケジュールが公開（Tokyo Art Beat）」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。Yahoo!ニュースから。ポーラ美術館でオリヴァー・ビア展、開館25周年の近現代美術展など。2027年の企画展スケジュールが公開(Tokyo Art Beat)。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 24.82,
+   "end": 40.51
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 40.79,
+   "end": 43.48
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 43.76,
+   "end": 47.06
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 47.34,
+   "end": 53.42
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は生成AIの話題です。ニコニコニュースから。「「AIに挙げられなければ、選ばれない」時代へ。生成AI上のブランドを可視化・分析し、GEO・LLMOを計測から改善まで」。",
+   "reading": "お次は生成エーアイの話題です。ニコニコニュースから。エーアイに挙げられなければ、選ばれない時代へ。生成エーアイ上のブランドを可視化・分析し、ジーイーオー・エルエルエムOを計測から改善まで。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 54.71,
+   "end": 69.13
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 2,
+   "start": 69.41,
+   "end": 71.53
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 71.81,
+   "end": 75.11
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、生成AIの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、生成エーアイの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 75.39,
+   "end": 82.81
+  },
+  {
+   "speaker": "haru",
+   "text": "それからクラウドの話題です。Unite.AIから。「AWS IAM、AIエージェントとワークロード向けSPIFFEアイデンティティをプレビュー公開」。",
+   "reading": "それからクラウドの話題です。Unite.エーアイから。エーダブリューエス アイエーエム、エーアイエージェントとワークロード向けエスピーアイエフエフイーアイデンティティをプレビュー公開。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 84.1,
+   "end": 96.1
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 3,
+   "start": 96.38,
+   "end": 99.46
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 99.74,
+   "end": 103.98
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、クラウドの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 104.26,
+   "end": 111.2
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。Yahoo!ニュースから。「「Pythonは今年も2位」 いま人とAIが“最も使える”言語とは――GitHub年次調査「Octoverse 2026」（＠IT）」。",
+   "reading": "続いては開発技術の話題です。Yahoo!ニュースから。パイソンは今年も2位 いま人とエーアイが“最も使える”言語とは――ギットハブ年次調査Octoverse 2026(@アイティー)。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 112.49,
+   "end": 127.28
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 4,
+   "start": 127.56,
+   "end": 129.46
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 129.74,
+   "end": 133.98
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、開発技術の分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、開発技術の分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 134.26,
+   "end": 141.62
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはデータサイエンスの話題です。Unite.AIから。「Rishabh Pande | 機械学習・AI研究者へのインタビュー」。",
+   "reading": "続いてはデータサイエンスの話題です。Unite.エーアイから。Rishabh Pande | 機械学習・エーアイ研究者へのインタビュー。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 142.91,
+   "end": 152.04
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 5,
+   "start": 152.32,
+   "end": 155.4
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 155.68,
+   "end": 159.92
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 160.2,
+   "end": 166.28
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。美術展ナビから。「今週末12月4日・5日に開幕の美術展 「彫る漆」（根津美術館）、「舟越直木」（渋谷区立松濤美術館）、「ジミー大西」（京都文化博物館）など」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。美術展ナビから。今週末12月4日・5日に開幕の美術展 彫る漆(根津美術館)、舟越直木(渋谷区立松濤美術館)、ジミー大西(京都文化博物館)など。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 167.57,
+   "end": 186.45
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 6,
+   "start": 186.73,
+   "end": 188.63
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 188.91,
+   "end": 192.21
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 192.49,
+   "end": 198.57
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては生成AIの話題です。ニコニコニュースから。「新東通信、「スキンケア商品選択における生成AIの利用実態調査」を実施」。",
+   "reading": "続いては生成エーアイの話題です。ニコニコニュースから。新東通信、スキンケア商品選択における生成エーアイの利用実態調査を実施。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 199.86,
+   "end": 210.06
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 210.34,
+   "end": 212.1
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 212.38,
+   "end": 215.68
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 7,
+   "start": 215.96,
+   "end": 223.86
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。千葉テレビ放送から。「『GTA6』無断PC移植問題、削除対象が汎用互換レイヤーまで拡大―GitHubで削除されたリポジトリは累計約13,800件に」。",
+   "reading": "続いては開発技術の話題です。千葉テレビ放送から。ジーティーエー6無断ピーシー移植問題、削除対象が汎用互換レイヤーまで拡大―ギットハブで削除されたリポジトリは累計約13,800件に。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 225.15,
+   "end": 240.34
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 8,
+   "start": 240.62,
+   "end": 242.52
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 242.8,
+   "end": 246.1
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 8,
+   "start": 246.38,
+   "end": 254.28
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては東京周辺の美術イベントの話題です。TRILLから。「【12月に行きたい展覧会】上野の森美術館「シンシナティ美術館展〜アメリカに渡ったヨーロッパの至宝〜」をご案内」。",
+   "reading": "続いては東京周辺の美術イベントの話題です。ティーアールアイエルエルから。12月に行きたい展覧会上野の森美術館シンシナティ美術館展ーアメリカに渡ったヨーロッパの至宝ーをご案内。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 255.57,
+   "end": 268.33
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 9,
+   "start": 268.61,
+   "end": 271.69
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 271.97,
+   "end": 276.21
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 276.49,
+   "end": 282.57
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては、風傳媒から。「森美術館、2027年4月より展覧会「世界はあそびでできている：アート・子ども・社会」を開催 ソ・ドホら11 組が参加」。",
+   "reading": "続いては、風傳媒から。森美術館、2027年4月より展覧会世界はあそびでできている:アート・子ども・社会を開催 ソ・ドホら11 組が参加。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 283.86,
+   "end": 298.17
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 10,
+   "start": 298.45,
+   "end": 300.35
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 300.63,
+   "end": 304.87
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 10,
+   "start": 305.15,
+   "end": 313.05
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、ファッションプレスから。「展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など」。",
+   "reading": "最後は、ファッションプレスから。展覧会デュフィ展東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 314.34,
+   "end": 325.84
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 11,
+   "start": 326.12,
+   "end": 328.02
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 328.3,
+   "end": 331.34
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 331.62,
+   "end": 340.01
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 341.3,
+   "end": 343.12
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 343.4,
+   "end": 347.58
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 347.86,
+   "end": 350.35
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 350.63,
+   "end": 353.92
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 354.2,
+   "end": 355.86
+  }
+ ],
+ "sources": [
+  {
+   "id": "n5643fadc",
+   "title": "ポーラ美術館でオリヴァー・ビア展、開館25周年の近現代美術展など。2027年の企画展スケジュールが公開（Tokyo Art Beat）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qd0wyd0hCWmVOck92aUpfbURCeHRJUkNjSXFnUVdwQ0NKQkJNdW5MUVc2RC1OYWxOY2R1MWVLVm9NNXYxV0NnYlhRdEJlVXpfODFZTHNCNlB0VGlFWUdfZlptUFNSbGJoeTlvT3BTeDNSd0lTNnVvZHdEcF9Va1U?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-04T19:55:39+09:00",
+   "related": [
+    "ポーラ美術館でオリヴァー・ビア展、開館25周年の近現代美術展など。2027年の企画展スケジュールが公開 (Tokyo Art Beat)（Yahoo!ニュース）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「ポーラ美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%A9%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "nfe680e48",
+   "title": "「AIに挙げられなければ、選ばれない」時代へ。生成AI上のブランドを可視化・分析し、GEO・LLMOを計測から改善まで",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKY3g3dHJyZnhTbmYwRFI0YkthSnJFdVQ1QlRpZWhiY3ZNaU1QYU80YVFwNWdhMDRRMklwTldGNHdSVjBIeXp4U2FVM0NsVWNLQjJGTzNRT1E3V21CMC11Nlc5MmNLU0tr?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-04T16:51:24+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "ne99a4c67",
+   "title": "AWS IAM、AIエージェントとワークロード向けSPIFFEアイデンティティをプレビュー公開",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUxTUjgxenAtaVBLY2lMX3lSbU44YkFrRFJ3T05wNzg1UXkydkZyQkRFNHRtaE9mNzVOa2JsOUJRbnlXYjg2VVgyWUR1a3NNRWhONzc0eXNyWGJVUjFIbUdFdXVfRGF6YTFaVmt6a0MtVUgydmJNRWRVOGNoN3FRNXN4aFRYMXFTelFTT3BkaXM?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-05T04:40:02+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n7c931038",
+   "title": "「Pythonは今年も2位」 いま人とAIが“最も使える”言語とは――GitHub年次調査「Octoverse 2026」（＠IT）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ORDVlaUNwcGZQeVo4eFgyMFRQNmdyX2FmYnBkQTUyYkhRSFZFSVUzcDRXS1FEbU9ZODZjd0lxQ0htYTVMQ3liaFlvVk5STXJ6WW8xWnhVbk1MNTZITjJDQnVFVjFYZEM5V3J2akV6YVdudXNLUjFtVFVUck5vVVU?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-04T07:00:16+09:00",
+   "related": [
+    "「Pythonは今年も2位」 いま人とAIが“最も使える”言語とは――GitHub年次調査「Octoverse 2026」 (＠IT)（Yahoo!ニュース）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「Python」",
+     "url": "https://ja.wikipedia.org/wiki/Python"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    }
+   ]
+  },
+  {
+   "id": "na712cb8b",
+   "title": "Rishabh Pande | 機械学習・AI研究者へのインタビュー",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzFwZDMyd3hFY3laWEVHWDhrYmZwNGFDTTVLaVk4Z3ZGckhWVnA2WmlaYTV1WmFCMVBzSVhydmxES0xJSE9GejI3cGxzd3JUMnBjWGo2Z0hCZTdYVWtsVlg1NlVBY1hJQVFfSHozRzJ0M1JPTkxvcXFJSFZMQThiSDJn?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-05T01:32:42+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n7bd45447",
+   "title": "今週末12月4日・5日に開幕の美術展 「彫る漆」（根津美術館）、「舟越直木」（渋谷区立松濤美術館）、「ジミー大西」（京都文化博物館）など",
+   "source": "美術展ナビ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50dFh3VDhsaHZjQXBkRlBRdHZBOHU1QjZ6dTJKc0RYUVhtWVJ1MkV2WjNxTUk0bmdHZ0FGY1VBalJXNnlINC1YZTZlZVQ0RjJKRkVvUlhnMlpwRzBGQVV0V29Ca3E3bFZq?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T05:14:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「根津美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「ジミー大西」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%9F%E3%83%BC%E5%A4%A7%E8%A5%BF"
+    }
+   ]
+  },
+  {
+   "id": "nd99c62fd",
+   "title": "新東通信、「スキンケア商品選択における生成AIの利用実態調査」を実施",
+   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzaUJsMkE2Y3N6MkpXcUF2Q05NN0lTZElRS2Y2dTJXWWlSekN2cTBIcTZ1M2YzbWJwZk91bVlWMVhHLXhKZWJLWDR3ZnZqaWNrcF9lRGh2TWJvaXJPX0JGaEJlZUJZZVBwZ1NFRlZZNm5PNmJkYVVYSA?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-05T02:00:32+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「新東通信」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%9D%B1%E9%80%9A%E4%BF%A1"
+    }
+   ]
+  },
+  {
+   "id": "n2ed2cd8b",
+   "title": "『GTA6』無断PC移植問題、削除対象が汎用互換レイヤーまで拡大―GitHubで削除されたリポジトリは累計約13,800件に",
+   "source": "千葉テレビ放送",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SUxYTjhwcFlzd29SdTNSSm5YQzMxRml5eV9XWHRUVUlZUUQ1czROX1lNcWFWNEZiQ3AyMjNZcGMyMjZ5SXdKS1BBek81ZnM1cW9zNEtpVWFzUlR2dEM4?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-05T00:47:49+09:00",
+   "related": [
+    "『GTA6』無断PC移植問題、削除対象が汎用互換レイヤーまで拡大―GitHubで削除されたリポジトリは累計約13,800件に 2枚目の写真・画像（Game*Spark）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「グランド・セフト・オートVI」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%82%BB%E3%83%95%E3%83%88%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%88VI"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    }
+   ]
+  },
+  {
+   "id": "n2b6fd98b",
+   "title": "【12月に行きたい展覧会】上野の森美術館「シンシナティ美術館展〜アメリカに渡ったヨーロッパの至宝〜」をご案内",
+   "source": "TRILL",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oZTJ2ME92MGNhS2pnQjBtNWxuQ2hYTnpjdjRhV0dPVDhqbk5uRk1CbWktcU1TMDRubzdScU91QzAwNEdsTmJpWjNKenE3Yms?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-05T04:05:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「上野の森美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「シンシナティ美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3%E3%82%B7%E3%83%8A%E3%83%86%E3%82%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n5f40e03c",
+   "title": "森美術館、2027年4月より展覧会「世界はあそびでできている：アート・子ども・社会」を開催 ソ・ドホら11 組が参加",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rbG5RWGxrSVJ1UnBqeWxsWmR0dnpnTkZSbHc0VkdPZkdOSGZHTS1Vb1VMRDAwQmtTOWc0czBLNVBUb0ZtcVpaNGxvZXh1TVRs?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-04T18:02:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「森美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n959b8845",
+   "title": "展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など",
+   "source": "ファッションプレス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sYkFiZW1ySW9SQTBvNVNfVVI3UDIxUGtKdTJDOXd6aXZUdGtQbG04OV9RbjRFLWV1dEZzYXctUGxCMUFvWjBhNHhxdkRva29TYWRnTkVjLXVtdHlYZHN0aDdsMGh4UUtt?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-04T18:01:10+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「東京都美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「ラウル・デュフィ」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A6%E3%83%AB%E3%83%BB%E3%83%87%E3%83%A5%E3%83%95%E3%82%A3"
+    }
+   ]
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}

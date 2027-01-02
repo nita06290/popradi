@@ -1,0 +1,853 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-16.mp3",
+ "duration": 368.42,
+ "generated_at": "2026-12-16T18:13:42.926909+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 13,
+    "ok": 13,
+    "prompt_tokens": 13648,
+    "output_tokens": 18037,
+    "thinking_tokens": 41242,
+    "errors": {}
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "12月19日・20日・21日に閉幕する美術展・展…",
+   "start": 23.11,
+   "source_ids": [
+    "n20c490fa"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "ＳＥホールディングス・アンド・インキュベーション…",
+   "start": 57.65,
+   "source_ids": [
+    "nce6bbe23"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "STマイクロエレクトロニクス…",
+   "start": 89.16,
+   "source_ids": [
+    "n1e2ac82a"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "GitHub Copilot -…",
+   "start": 117.35,
+   "source_ids": [
+    "n38fe03b9"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "銀行業務における機械学習の主要メーカーと競争環境",
+   "start": 148.19,
+   "source_ids": [
+    "n340a0550"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "20人が選ぶ2026年の展覧会60：権祥海（東京…",
+   "start": 171.92,
+   "source_ids": [
+    "nf43db283"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "[ITmedia News] Google…",
+   "start": 203.13,
+   "source_ids": [
+    "ncc034261"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "GitHub、Copilot…",
+   "start": 248.0,
+   "source_ids": [
+    "n3a3d424d"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "【ボクらの維新通信社 連載】東京都写真美術館で幕…",
+   "start": 278.79,
+   "source_ids": [
+    "n465ddb3c"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "スウェーデンの陶磁器「グスタフスベリ」大規模展覧…",
+   "start": 305.41,
+   "source_ids": [
+    "n8ac83db6"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "千葉市美術館で「千葉国展」開催…",
+   "start": 330.25,
+   "source_ids": [
+    "n137033bf"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 352.26,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "おはようございます！あさイチ ポプラジ、パーソナリティのハルです。",
+   "reading": "おはようございます!あさイチ ポプラジ、パーソナリティのハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.35
+  },
+  {
+   "speaker": "sora",
+   "text": "おはようございまーす、ソラです！今日もニュースをゆるっとチェックしていきましょう！",
+   "reading": "おはようございまーす、ソラです!今日もニュースをゆるっとチェックしていきましょう!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 6.63,
+   "end": 11.76
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 12.04,
+   "end": 21.82
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。美術展ナビから。「12月19日・20日・21日に閉幕する美術展・展覧会40 「エリック・カール展 はじまりは、はらぺこあおむし」（福岡県立美術館）…」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。美術展ナビから。12月19日・20日・21日に閉幕する美術展・展覧会40 エリック・カール展 はじまりは、はらぺこあおむし(福岡県立美術館)...。",
+   "emotion": "thinking",
+   "chapter": 1,
+   "start": 23.11,
+   "end": 42.42
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 1,
+   "start": 42.7,
+   "end": 44.6
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 44.88,
+   "end": 48.18
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 1,
+   "start": 48.46,
+   "end": 56.36
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。日本経済新聞から。「ＳＥホールディングス・アンド・インキュベーションズ[9478]：【SEデザイン】生成AIで「選ばれる」ためのBtoB向けLLMO診断・伴走支…」。",
+   "reading": "それから生成エーアイの話題です。日本経済新聞から。エスイーホールディングス・アンド・インキュベーションズ[9478]:エスイーデザイン生成エーアイで選ばれるためのBtoB向けエルエルエムO診断・伴走支...。",
+   "emotion": "thinking",
+   "chapter": 2,
+   "start": 57.65,
+   "end": 74.96
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 75.24,
+   "end": 77.93
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 78.21,
+   "end": 81.51
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 81.79,
+   "end": 87.87
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはクラウドの話題です。BigGo ファイナンスから。「STマイクロエレクトロニクス、AI向けレーザーチップでAWSと2件目の数十億ドル規模契約を締結」。",
+   "reading": "続いてはクラウドの話題です。BigGo ファイナンスから。エスティーマイクロエレクトロニクス、エーアイ向けレーザーチップでエーダブリューエスと2件目の数十億ドル規模契約を締結。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 89.16,
+   "end": 101.59
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 101.87,
+   "end": 104.56
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 104.84,
+   "end": 107.88
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 3,
+   "start": 108.16,
+   "end": 116.06
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。TECH NOISYから。「GitHub Copilot - コードレビューにAdaptive・Max追加、30%引きは12月31日まで」。",
+   "reading": "続いては開発技術の話題です。ティーイーシーエイチ エヌオーアイエスワイから。ギットハブ Copilot - コードレビューにAdaptive・Max追加、30%引きは12月31日まで。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 117.35,
+   "end": 131.78
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 132.06,
+   "end": 135.14
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 135.42,
+   "end": 138.72
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 4,
+   "start": 139.0,
+   "end": 146.9
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはデータサイエンスの話題です。pando.lifeから。「銀行業務における機械学習の主要メーカーと競争環境」。",
+   "reading": "続いてはデータサイエンスの話題です。pando.lifeから。銀行業務における機械学習の主要メーカーと競争環境。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 148.19,
+   "end": 156.9
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 5,
+   "start": 157.18,
+   "end": 159.3
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 159.58,
+   "end": 162.88
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 163.16,
+   "end": 170.63
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。美術手帖から。「20人が選ぶ2026年の展覧会60：権祥海（東京都現代美術館学芸員）｜画像ギャラリー 1 / 4」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。美術手帖から。20人が選ぶ2026年の展覧会60:権祥海(東京都現代美術館学芸員)|画像ギャラリー 1 / 4。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 171.92,
+   "end": 187.37
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 187.65,
+   "end": 190.34
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 190.62,
+   "end": 193.66
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 6,
+   "start": 193.94,
+   "end": 201.84
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。ITmedia NEWSから。「[ITmedia News] Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に」。",
+   "reading": "それから生成エーアイの話題です。ITmedia エヌイーダブリューエスから。[ITmedia News] グーグル、音楽生成エーアイLyria 4発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 203.13,
+   "end": 219.08
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 219.36,
+   "end": 221.48
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明によると、Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え…",
+   "reading": "記事の説明によると、グーグルは、音楽生成エーアイLyria 4を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え...",
+   "emotion": "thinking",
+   "chapter": 7,
+   "start": 221.76,
+   "end": 235.69
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 235.97,
+   "end": 239.01
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、生成AIの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、生成エーアイの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 239.29,
+   "end": 246.71
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は開発技術の話題です。BigGo ファイナンスから。「GitHub、Copilot FusionはClaude Code比でコーディングエージェントのコスト58%減・エネルギー41%減と発表」。",
+   "reading": "お次は開発技術の話題です。BigGo ファイナンスから。ギットハブ、Copilot Fusionはクロード Code比でコーディングエージェントのコスト58%減・エネルギー41%減と発表。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 248.0,
+   "end": 262.64
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 8,
+   "start": 262.92,
+   "end": 266.0
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 266.28,
+   "end": 269.32
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 8,
+   "start": 269.6,
+   "end": 277.5
+  },
+  {
+   "speaker": "haru",
+   "text": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。「【ボクらの維新通信社 連載】東京都写真美術館で幕末から明治の貴重な写真展を開催中!」。",
+   "reading": "それから東京周辺の美術イベントの話題です。ウォーカープラスから。ボクらの維新通信社 連載東京都写真美術館で幕末から明治の貴重な写真展を開催中!。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 278.79,
+   "end": 291.08
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 9,
+   "start": 291.36,
+   "end": 294.44
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 294.72,
+   "end": 297.76
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 298.04,
+   "end": 304.12
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は、千葉テレビ放送株式会社から。「スウェーデンの陶磁器「グスタフスベリ」大規模展覧会が東京・汐留で、リサ・ラーソンら作品約300点」。",
+   "reading": "お次は、千葉テレビ放送株式会社から。スウェーデンの陶磁器グスタフスベリ大規模展覧会が東京・汐留で、リサ・ラーソンら作品約300点。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 305.41,
+   "end": 316.98
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 10,
+   "start": 317.26,
+   "end": 319.02
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 319.3,
+   "end": 322.6
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 322.88,
+   "end": 328.96
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、Infoseekから。「千葉市美術館で「千葉国展」開催 個性豊かな作品並ぶ １２月２０日まで」。",
+   "reading": "最後は、Infoseekから。千葉市美術館で千葉国展開催 個性豊かな作品並ぶ 12月20日まで。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 330.25,
+   "end": 338.63
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 11,
+   "start": 338.91,
+   "end": 341.03
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 341.31,
+   "end": 344.61
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 344.89,
+   "end": 350.97
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 352.26,
+   "end": 354.08
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 354.36,
+   "end": 358.54
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 358.82,
+   "end": 361.31
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 361.59,
+   "end": 364.88
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 365.16,
+   "end": 366.82
+  }
+ ],
+ "sources": [
+  {
+   "id": "n20c490fa",
+   "title": "12月19日・20日・21日に閉幕する美術展・展覧会40 「エリック・カール展 はじまりは、はらぺこあおむし」（福岡県立美術館）、「歌川広重 江戸のベストアングル」（東京国立博物館）など",
+   "source": "美術展ナビ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56a3V5eFdOTm5TNkVaXzRUZTZZNEJ0Sml3T25MaE9YbEVsOUhUUWNnYjZaRm92TTJTcXpRY3E4XzJpMmtjSHlRbHBoVFdqa0dsTU93MGUzLVJkVDg2bGFZc0N3SGVJOGNs?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-16T00:32:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「エリック・カール」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AB%E3%83%BC%E3%83%AB"
+    },
+    {
+     "source": "Wikipedia「歌川広重」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%8C%E5%B7%9D%E5%BA%83%E9%87%8D"
+    },
+    {
+     "source": "Wikipedia「福岡県立美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "nce6bbe23",
+   "title": "ＳＥホールディングス・アンド・インキュベーションズ[9478]：【SEデザイン】生成AIで「選ばれる」ためのBtoB向けLLMO診断・伴走支援サービスを拡充 2026年12月16日(適時開示) ：日経会社情報DIGITAL",
+   "source": "日本経済新聞",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93VkV5Y2ZtdnhmREozS01OYkVYQWlyT2wyd0ljN1JjbE1DTXN6U3liVW1kVXZwRGJ1bDRNdTEtejZNVUdFMjJ5VndQR3ItdjRRdGlDTmhhemNKXzBfRFJheEVaUUo4VU1iZ2c?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-16T11:30:00+09:00",
+   "related": [
+    "三菱総合研究所[3636]：三菱オートリースと生成AIを活用した「案件審査サポートAI」を開発 2026年12月16日(適時開示) ：日経会社情報DIGITAL（日本経済新聞）",
+    "生成AI大賞2026（日経BPイベント＆セミナー）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「翔泳社」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BF%94%E6%B3%B3%E7%A4%BE"
+    },
+    {
+     "source": "Wikipedia「三菱総合研究所」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E6%89%80"
+    },
+    {
+     "source": "Wikipedia「日経BP」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%B5%8CBP"
+    }
+   ]
+  },
+  {
+   "id": "n1e2ac82a",
+   "title": "STマイクロエレクトロニクス、AI向けレーザーチップでAWSと2件目の数十億ドル規模契約を締結",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00bkxPTFZLTlh5a3hLTEZXV3hydXFpMEhrN0RvbExPWG1tVHNQMkl3TUZ6cHJqRWoycl80RnAwN3V6SUs0bkdyTFJVVHdqSlhqWW5LbUdPbEo1Y01naHUtbUVXYm82SEVwOWxjaWluWjJnRzRR?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-16T16:36:00+09:00",
+   "related": [
+    "STマイクロエレクトロニクス、AWSとレーザー製品で数十億ドル規模の2件目の契約を締結（Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース）",
+    "STマイクロエレクトロニクス、AWSのAIデータセンター向けにInPレーザーを供給へ（Unite.AI）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「STマイクロエレクトロニクス」",
+     "url": "https://ja.wikipedia.org/wiki/ST%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
+    },
+    {
+     "source": "Wikipedia「Amazon Web Services」",
+     "url": "https://ja.wikipedia.org/wiki/Amazon_Web_Services"
+    }
+   ]
+  },
+  {
+   "id": "n38fe03b9",
+   "title": "GitHub Copilot - コードレビューにAdaptive・Max追加、30%引きは12月31日まで",
+   "source": "TECH NOISY",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXZlZFZDQllKa1dRdWZqMmJIbkdid1FJdmtfTG5UakFhbFVkSjdtN19IbEVOWFpVVnJsZWhTakg1VmRvRUlGWlUxdFVYRElRd2RzMTFCNzlZYXFyTEUzNk52SzJkd3NyZGVmbnUxeHhtQk40b1YtR1Z2S2VoVTFlT0pZUQ?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-16T16:06:54+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「GitHub Copilot」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub_Copilot"
+    }
+   ]
+  },
+  {
+   "id": "n340a0550",
+   "title": "銀行業務における機械学習の主要メーカーと競争環境",
+   "source": "pando.life",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkajJ1b2UtR0tWczRBM1Q1elo2V2hBZDUybWJ5dDZoZ3hTTWgtTVpTSXp3LUs0OEZmcUl5SFdPT0lrMDFwa1BoM0xR?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-16T14:03:38+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「機械学習」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92"
+    }
+   ]
+  },
+  {
+   "id": "nf43db283",
+   "title": "20人が選ぶ2026年の展覧会60：権祥海（東京都現代美術館学芸員）｜画像ギャラリー 1 / 4",
+   "source": "美術手帖",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Mb3Z0RTJPcHM2YkFmMG1ROFViN2FGRjBfa1dZOXIydWdta0NmbURXUGRSWlFoSGJmOGl2TGpHb2JXVkxiMTQ5SHFoelpPTzdCczlpTlZVa012LWRRd25RN3BtUkQ5bmNUVHV5MHg4aw?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-16T11:27:18+09:00",
+   "related": [
+    "20人が選ぶ2026年の展覧会60：権祥海（東京都現代美術館学芸員）｜画像ギャラリー 3 / 4（美術手帖）",
+    "20人が選ぶ2026年の展覧会60：権祥海（東京都現代美術館学芸員）（美術手帖）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「東京都現代美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    },
+    {
+     "source": "Wikipedia「美術手帖」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E8%A1%93%E6%89%8B%E5%B8%96"
+    }
+   ]
+  },
+  {
+   "id": "ncc034261",
+   "title": "[ITmedia News] Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+   "source": "ITmedia NEWS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+   "topic": "生成AI",
+   "published_at": "2026-12-16T08:22:48+09:00",
+   "related": [
+    "グーグル、音楽生成AI「Lyria 4」提供開始。曲の一部や楽器ごとの編集に対応（あたらしい経済）",
+    "Google、曲の構造設計から編曲まで支援する音楽生成AI「Lyria 4」を公開（BigGo ファイナンス）",
+    "Googleが音楽生成AIの「Lyria 4」を発表（GIGAZINE）",
+    "グーグル、音楽生成AI「Lyria 4」を発表 鼻歌から曲作り、楽器だけの差し替えも（CNET Japan）",
+    "Google、音楽生成AI「Lyria 4」公開 鼻歌や自分の演奏から曲を構築、区間や楽器だけの再編集に対応（テクノエッジ TechnoEdge）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「Google」",
+     "url": "https://ja.wikipedia.org/wiki/Google"
+    },
+    {
+     "source": "Wikipedia「ITmedia」",
+     "url": "https://ja.wikipedia.org/wiki/ITmedia"
+    }
+   ]
+  },
+  {
+   "id": "n3a3d424d",
+   "title": "GitHub、Copilot FusionはClaude Code比でコーディングエージェントのコスト58%減・エネルギー41%減と発表",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNZTg3ejZxbkNUMDJFS2xNOENaRU9uNzNKd0J1NzhpWVA1Q3NENkY1c25MaFVWUGVCQS1vVlBEQlFIRUVUTWc1bmdHOFlxN1h2ZXd2VXpmQlZ5ejFDM2VZVjQycWVOSW1uMjhTNnpLQzhCS18y?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-16T12:05:00+09:00",
+   "related": [
+    "GitHubのAI開発支援、作業費用58%低く Claude比（Chosunbiz）",
+    "GitHub Copilot FusionがTerminal-Bench 4.1で1位——特定構成比で58%低コスト・41%省エネ推定、モデル自動切替「カスケード」が奏功（ai.freelance-job.com）",
+    "GitHub Copilot Fusionがコーディングベンチマークでエネルギー使用量を41%削減（blockchain.news）"
+   ],
+   "notes": [
+    {
+     "source": "Wikipedia「GitHub Copilot」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub_Copilot"
+    },
+    {
+     "source": "Wikipedia「GitHub」",
+     "url": "https://ja.wikipedia.org/wiki/GitHub"
+    },
+    {
+     "source": "Wikipedia「Claude」",
+     "url": "https://ja.wikipedia.org/wiki/Claude"
+    }
+   ]
+  },
+  {
+   "id": "n465ddb3c",
+   "title": "【ボクらの維新通信社 連載】東京都写真美術館で幕末から明治の貴重な写真展を開催中!",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kc0F3ZEF2bEQxV3hOUERCZUs2WHJZRDBLSmp3ZWtNc0VwUGNySUY4VWJHUGNsMnI1QkVTUTNubGphMXExOWVLeEFnMGlMMXQxbFBQbkR0Tmtjc1NVbWQyRnlRa2pMS2ZNR2dLQW1mTzRORkxJS1hXaWJscw?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-16T09:22:54+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「東京都写真美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%86%99%E7%9C%9F%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  },
+  {
+   "id": "n8ac83db6",
+   "title": "スウェーデンの陶磁器「グスタフスベリ」大規模展覧会が東京・汐留で、リサ・ラーソンら作品約300点",
+   "source": "千葉テレビ放送株式会社",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xalp3UVZvWUkxdXhsTHBLRGduSGRUdUNBbWs2LW1fbjItb0lhcmx1Tm1uOE9pcHNTU0QwZkZ3XzlxQ1hKVThndE1RendaNXQzcnNqRjU5enNNSUN1TEtv?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-16T16:50:25+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「グスタフスベリ」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%82%B9%E3%82%BF%E3%83%95%E3%82%B9%E3%83%99%E3%83%AA"
+    },
+    {
+     "source": "Wikipedia「リサ・ラーソン」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B5%E3%83%BB%E3%83%A9%E3%83%BC%E3%82%BD%E3%83%B3"
+    },
+    {
+     "source": "Wikipedia「汐留」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E7%95%99"
+    }
+   ]
+  },
+  {
+   "id": "n137033bf",
+   "title": "千葉市美術館で「千葉国展」開催 個性豊かな作品並ぶ １２月２０日まで",
+   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aGNOeXZoNTl2MUtfYTFtZjZJb0Ftb3V3OWd0WlpVUWRqV2FkWlNuYmJ6TmFETVdJVDM3TXJFd3o5REs2amJaeHh4MGE2LUdMY1Q0cFpYRXZuazE3SDdHUERLQkx0dU4zNkRxRlVPZTFSdw?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-16T15:50:00+09:00",
+   "related": [],
+   "notes": [
+    {
+     "source": "Wikipedia「千葉市美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ]
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}

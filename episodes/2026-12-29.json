@@ -1,0 +1,753 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-29.mp3",
+ "duration": 337.86,
+ "generated_at": "2026-12-29T12:05:59.962798+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 17,
+    "ok": 8,
+    "prompt_tokens": 6755,
+    "output_tokens": 11848,
+    "thinking_tokens": 29874,
+    "errors": {
+     "503": 5
+    }
+   },
+   "gemini:gemini-3.5-flash-lite": {
+    "calls": 6,
+    "ok": 4,
+    "prompt_tokens": 3063,
+    "output_tokens": 3512,
+    "thinking_tokens": 0,
+    "errors": {
+     "503": 2
+    }
+   },
+   "gemini:gemini-3.8-flash": {
+    "calls": 4,
+    "ok": 1,
+    "prompt_tokens": 826,
+    "output_tokens": 1419,
+    "thinking_tokens": 657,
+    "errors": {
+     "503": 3
+    }
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "【0円アート散歩】東京で無料の展覧会6選｜202…",
+   "start": 25.16,
+   "source_ids": [
+    "n27b2f334"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "生成AI関連の記事、2026年は11月までで1,…",
+   "start": 56.03,
+   "source_ids": [
+    "n843a8cbd"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "AWS、OpenAIのAIエージェント運用基盤を…",
+   "start": 82.05,
+   "source_ids": [
+    "ncb8c9014"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "kz様のPython 3 エンジニア認定基礎試験…",
+   "start": 108.71,
+   "source_ids": [
+    "ne576341a"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "賃料の違い約93%を説明、機械学習の予測誤差は6…",
+   "start": 136.5,
+   "source_ids": [
+    "nc15b1248"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "展覧会「大ゴッホ展 アルルの跳ね橋」東京・上野の…",
+   "start": 162.69,
+   "source_ids": [
+    "n69c989af"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "韓国住宅都市保証公社、生成AIで監査業務を高度化",
+   "start": 192.48,
+   "source_ids": [
+    "n2f01c64f"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "GitHubスター急増top10（2026年12…",
+   "start": 214.84,
+   "source_ids": [
+    "n537a1340"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "“ナンセンス絵本”長新太の企画展が…",
+   "start": 243.09,
+   "source_ids": [
+    "naedc51ff"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "写真家ユージン・スミスの生誕100周年を回顧する…",
+   "start": 268.21,
+   "source_ids": [
+    "n9696f101"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "神秘的で不可思議な“あやしい”魅力…",
+   "start": 293.67,
+   "source_ids": [
+    "nc082231c"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 321.7,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "みなさんおはようございます！あさイチ ポプラジの時間です。ハルです。",
+   "reading": "みなさんおはようございます!あさイチ ポプラジの時間です。ハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.74
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラです！12月29日 火曜日、朝のおともに今日の気になるニュースをお届けします！",
+   "reading": "ソラです!12月29日 火曜日、朝のおともに今日の気になるニュースをお届けします!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 7.02,
+   "end": 13.81
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 14.09,
+   "end": 23.87
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。Tokyo Art Beatから。「【0円アート散歩】東京で無料の展覧会6選｜2027年1月 美術館からギャラリーまでおすすめをピックアップ」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。Tokyo Art Beatから。0円アート散歩東京で無料の展覧会6選|2027年1月 美術館からギャラリーまでおすすめをピックアップ。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 25.16,
+   "end": 39.37
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 1,
+   "start": 39.65,
+   "end": 41.55
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 41.83,
+   "end": 46.07
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 46.35,
+   "end": 54.74
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。Dellows Newsから。「生成AI関連の記事、2026年は11月までで1,452件」。",
+   "reading": "それから生成エーアイの話題です。Dellows Newsから。生成エーアイ関連の記事、2026年は11月までで1,452件。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 56.03,
+   "end": 66.14
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 2,
+   "start": 66.42,
+   "end": 68.54
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 68.82,
+   "end": 73.06
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、生成AIの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、生成エーアイの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 73.34,
+   "end": 80.76
+  },
+  {
+   "speaker": "haru",
+   "text": "お次はクラウドの話題です。BigGo ファイナンスから。「AWS、OpenAIのAIエージェント運用基盤をプレビュー公開 推論はBedrock、実行は自社環境で」。",
+   "reading": "お次はクラウドの話題です。BigGo ファイナンスから。エーダブリューエス、オープンエーアイのエーアイエージェント運用基盤をプレビュー公開 推論はベッドロック、実行は自社環境で。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 82.05,
+   "end": 95.3
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 3,
+   "start": 95.58,
+   "end": 97.48
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 97.76,
+   "end": 101.06
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 101.34,
+   "end": 107.42
+  },
+  {
+   "speaker": "haru",
+   "text": "それから開発技術の話題です。ZDNET Japanから。「kz様のPython 3 エンジニア認定基礎試験合格体験記を公開しました」。",
+   "reading": "それから開発技術の話題です。ゼットディーエヌイーティー Japanから。kz様のパイソン 3 エンジニア認定基礎試験合格体験記を公開しました。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 108.71,
+   "end": 120.09
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 120.37,
+   "end": 123.45
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 123.73,
+   "end": 127.03
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 4,
+   "start": 127.31,
+   "end": 135.21
+  },
+  {
+   "speaker": "haru",
+   "text": "それからデータサイエンスの話題です。Dellows Newsから。「賃料の違い約93%を説明、機械学習の予測誤差は6.8%」。",
+   "reading": "それからデータサイエンスの話題です。Dellows Newsから。賃料の違い約93%を説明、機械学習の予測誤差は6.8%。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 136.5,
+   "end": 147.09
+  },
+  {
+   "speaker": "sora",
+   "text": "へえ〜、そうなんですね！",
+   "reading": "へえー、そうなんですね!",
+   "emotion": "excited",
+   "chapter": 5,
+   "start": 147.37,
+   "end": 149.13
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 149.41,
+   "end": 153.65
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、データサイエンスの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 153.93,
+   "end": 161.4
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。ファッションプレスから。「展覧会「大ゴッホ展 アルルの跳ね橋」東京・上野の森美術館で、ゴッホの傑作が約70年ぶりに来日」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。ファッションプレスから。展覧会大ゴッホ展 アルルの跳ね橋東京・上野の森美術館で、ゴッホの傑作が約70年ぶりに来日。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 162.69,
+   "end": 176.23
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 176.51,
+   "end": 179.2
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 179.48,
+   "end": 182.52
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 182.8,
+   "end": 191.19
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。Chosunbizから。「韓国住宅都市保証公社、生成AIで監査業務を高度化」。",
+   "reading": "それから生成エーアイの話題です。Chosunbizから。韓国住宅都市保証公社、生成エーアイで監査業務を高度化。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 192.48,
+   "end": 201.21
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 201.49,
+   "end": 203.61
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 203.89,
+   "end": 207.19
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 207.47,
+   "end": 213.55
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。Howl.Linkから。「GitHubスター急増top10（2026年12月29日）― 24時間で星を集めたリポジトリ｜がちもとさん」。",
+   "reading": "続いては開発技術の話題です。Howl.Linkから。ギットハブスター急増top10(2026年12月29日)― 24時間で星を集めたリポジトリ|がちもとさん。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 214.84,
+   "end": 228.66
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 8,
+   "start": 228.94,
+   "end": 230.84
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 231.12,
+   "end": 234.16
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、開発技術の分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、開発技術の分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 234.44,
+   "end": 241.8
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。「“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 243.09,
+   "end": 254.01
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 254.29,
+   "end": 256.98
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 257.26,
+   "end": 260.56
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 260.84,
+   "end": 266.92
+  },
+  {
+   "speaker": "haru",
+   "text": "それから、ウォーカープラスから。「写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催」。",
+   "reading": "それから、ウォーカープラスから。写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 268.21,
+   "end": 277.28
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 10,
+   "start": 277.56,
+   "end": 279.68
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 279.96,
+   "end": 284.2
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 10,
+   "start": 284.48,
+   "end": 292.38
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、ウォーカープラスから。「神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館で「あやしい絵展」が開催」。",
+   "reading": "最後は、ウォーカープラスから。神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館であやしい絵展が開催。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 293.67,
+   "end": 304.25
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 304.53,
+   "end": 307.22
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 307.5,
+   "end": 311.74
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 312.02,
+   "end": 320.41
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 321.7,
+   "end": 323.52
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 323.8,
+   "end": 327.98
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 328.26,
+   "end": 330.75
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 331.03,
+   "end": 334.32
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 334.6,
+   "end": 336.26
+  }
+ ],
+ "sources": [
+  {
+   "id": "n27b2f334",
+   "title": "【0円アート散歩】東京で無料の展覧会6選｜2027年1月 美術館からギャラリーまでおすすめをピックアップ",
+   "source": "Tokyo Art Beat",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQekFhVkdlZHpwbUFBeENZTEJhLXFNN19CV09KMTNSM2dnX0dFVkZlbEtzc2RnSzZfcmdtOUdJa2l6QmUtbE1qWVctd2Y0dno2V1hPZDlZSzNINk1xTi1xcDBFZTF1TXJad2E1TnMxa0EtOFZuTkFfNl9UaUc3aVhRcQ?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-28T14:10:17+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n843a8cbd",
+   "title": "生成AI関連の記事、2026年は11月までで1,452件",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jUThXNDM3LUoyTlNOT2ZianFDNlpHN3ZVbFVxRWhNbGhyY1dHd0pPcGxMcV9GZ0diWWoyLW5UT2JkZnpGeVZB?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-29T11:00:02+09:00",
+   "related": [
+    "デジタル・クライシス白書-2026年11月度-委託先から生成AIまで 自社の管理外で起きる「情報流出」への備え方（北海道新聞デジタル）"
+   ],
+   "notes": []
+  },
+  {
+   "id": "ncb8c9014",
+   "title": "AWS、OpenAIのAIエージェント運用基盤をプレビュー公開 推論はBedrock、実行は自社環境で",
+   "source": "BigGo ファイナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zTUJCT0ZtMXBpbm1RREhtVTlUbm9mbXhmU3Jyc2lCSThNVWJFM2lqUUdQWWE2NnprWGZDbXJMU3praGoxSjdYYUJMTDdnY0YwVGRZMUJKWW9uYjl2MXhVMTNDWkZ2dW4xLTh3S2tOUE1rRWZN?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-29T08:55:00+09:00",
+   "related": [
+    "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開 実行は自社環境 (ビジネス＋IT)（Yahoo!ニュース）",
+    "AWS、OpenAIモデルで動くAIエージェントの管理基盤をプレビュー公開 実行は自社環境（ビジネス+IT）"
+   ],
+   "notes": []
+  },
+  {
+   "id": "ne576341a",
+   "title": "kz様のPython 3 エンジニア認定基礎試験合格体験記を公開しました",
+   "source": "ZDNET Japan",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UUXVBVnF1c3gyS1JKN2x2azYwbUdpRmZSVVpVM014X2dQVng2Zno3VU1rb0lKUXNXd09VZDI3dHlGYmp3bTU1M0hBY05peWRVVEhZ?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-29T10:00:00+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "nc15b1248",
+   "title": "賃料の違い約93%を説明、機械学習の予測誤差は6.8%",
+   "source": "Dellows News",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CSXlWWnZTYWxJUzJRUU5xUE96U19Zd0NKTDcwbXJXRDNGX2RONHJKYVVBNDluRG9ad1pHaVdITTVrUlZWaWU0?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-28T17:04:22+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n69c989af",
+   "title": "展覧会「大ゴッホ展 アルルの跳ね橋」東京・上野の森美術館で、ゴッホの傑作が約70年ぶりに来日",
+   "source": "ファッションプレス",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12VkJrdGlGYTF3Nl9ac2UwUkdNVGV1UHBOY29GN1lSd1BFZ2hSNS1lREV6Qkp4cG5SZHRzc2hkcmlJdzZ2OTV4ZjFwXzAwUDdoTXUw?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-28T14:06:41+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n2f01c64f",
+   "title": "韓国住宅都市保証公社、生成AIで監査業務を高度化",
+   "source": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDFWdWxoODNlX0kzQ1haM2lJUVNmWXpSZHZrSnhfemhiR0pEUEFFbS1jekduMm83dndoSnBjUEVxbGEzWUdzRzdlUUFQVl95WmtFemZkUXFWTWgzQ2oxYmhDRGRGdEVKN3F3Z1pKUC04VTRPZklTS0dIa1Y1NllXWkJvWU3SAZgBQVVfeXFMUGtvcjluckFkNGZhYm4zMXFPWWdiMlVhMElKXy1NXzk5azNWMmlXZGg2WGRnRTZqRXlJYVA2RzFobzdHS2p1X05ObG1JZzE5c2xQaGNXSnNnOWlKS2JjdjBXVGpFUGthZk1DRUI5aldLSWVBUG9ZenVySXQtbzQ1REJ0d3R3dy1UVW9MRUxXNW12UXh5UldrWC0?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-29T10:50:00+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n537a1340",
+   "title": "GitHubスター急増top10（2026年12月29日）― 24時間で星を集めたリポジトリ｜がちもとさん",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01emxWbmE3eWI5VTdadUNscVVRb3lKNmdzekNtVjJXTE44Y2lFV0cyYURsZkNVMGxQYzlz?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-29T07:29:03+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "naedc51ff",
+   "title": "“ナンセンス絵本”長新太の企画展が、ちひろ美術館・東京で開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pX2dxNnU4TzFxRGgyUFRGLVlIUlBFemNQSlV0LTJ2U281X3hoVkhtaUQ1bXJ2Si16TTdVd2NMc2xSYTNydXFoVzZrZGliLXZvV2laQ3ZpeWtYVWFwYXlaSUozSEtTRUR2?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-28T11:48:41+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n9696f101",
+   "title": "写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0bnNmTlZzS2tiSVFtWVI4QXhoLUszekphdHV0NHBLcnR6SzVWYlZKYlBMdGVDbWZGV1hkWm01OVpBSUJzUnUwZnBLd0tHUHlHaFVxUlUzdTBsTTFjVGVhVzJYdUNtdE5qSnc?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-28T11:40:26+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "nc082231c",
+   "title": "神秘的で不可思議な“あやしい”魅力、東京都千代田区の東京国立近代美術館で「あやしい絵展」が開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50a0lDd1ZGWnBvbUx0SVlCekZnN3RYaGN2WFJUcTZodHZRYm5nR2p0WVFEcFRaUHBMWS1XT2hMUk9TdFpzdWV3NW9vNC05OHhtNVJSOUtfTTlJVkNmTkJhbF93Z3MtOC1CdDZRbGJR?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-29T09:48:07+09:00",
+   "related": [],
+   "notes": []
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}

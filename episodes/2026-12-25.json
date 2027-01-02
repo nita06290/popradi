@@ -1,0 +1,730 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "title": "東京周辺の美術イベント・生成AIほか ニュース11本",
+ "summary": "東京周辺の美術イベント・生成AI・クラウドなど11本のニュースを2人でゆるっと紹介。",
+ "audio": "audio/2026-12-25.mp3",
+ "duration": 355.1,
+ "generated_at": "2026-12-25T08:56:11.412290+09:00",
+ "generator": {
+  "llm": "template",
+  "tts": "voicevox",
+  "sample": false,
+  "usage": {
+   "gemini:gemini-3.5-flash": {
+    "calls": 16,
+    "ok": 12,
+    "prompt_tokens": 9845,
+    "output_tokens": 17776,
+    "thinking_tokens": 39684,
+    "errors": {
+     "503": 4
+    }
+   }
+  }
+ },
+ "speakers": {
+  "haru": {
+   "name": "ハル",
+   "role": "解説役",
+   "color": "#FF7A3D",
+   "credit": "VOICEVOX:夜語トバリ"
+  },
+  "sora": {
+   "name": "ソラ",
+   "role": "聞き役",
+   "color": "#2EC4B6",
+   "credit": "VOICEVOX:青山龍星"
+  }
+ },
+ "chapters": [
+  {
+   "title": "オープニング",
+   "start": 1.44,
+   "source_ids": [],
+   "topic": ""
+  },
+  {
+   "title": "企画展「銅版画家・駒井哲郎…",
+   "start": 25.23,
+   "source_ids": [
+    "n50fae859"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "AIコーディングアシスタント市場…",
+   "start": 56.08,
+   "source_ids": [
+    "nc9e37655"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "法人向け集計サービス「アタボー5 on…",
+   "start": 87.23,
+   "source_ids": [
+    "ne2e4694b"
+   ],
+   "topic": "クラウド"
+  },
+  {
+   "title": "GitHubのコメント欄に「偽バグ修正コマンド」…",
+   "start": 115.76,
+   "source_ids": [
+    "n80675cd1"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "Python機械学習の実践ガイド…",
+   "start": 144.48,
+   "source_ids": [
+    "nad76b72d"
+   ],
+   "topic": "データサイエンス"
+  },
+  {
+   "title": "写真家ユージン・スミスの生誕100周年を回顧する…",
+   "start": 167.51,
+   "source_ids": [
+    "n270fdbfe"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "「パラメータ数の呪縛」を超えるか —…",
+   "start": 195.58,
+   "source_ids": [
+    "n6e23ebc4"
+   ],
+   "topic": "生成AI"
+  },
+  {
+   "title": "pnpmに認証トークン窃取の脆弱性…",
+   "start": 225.06,
+   "source_ids": [
+    "ncbe7eb79"
+   ],
+   "topic": "開発技術"
+  },
+  {
+   "title": "生命あふれる29演目37公演…",
+   "start": 256.27,
+   "source_ids": [
+    "n472a9270"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "夏休み最後の思い出づくりに！日本最大級のおでかけ…",
+   "start": 288.2,
+   "source_ids": [
+    "n3ca482d4"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "アニメ『ゴールデンカムイ』初の展覧会が東京・札幌…",
+   "start": 312.8,
+   "source_ids": [
+    "n79c001e4"
+   ],
+   "topic": "東京周辺の美術イベント"
+  },
+  {
+   "title": "エンディング",
+   "start": 338.94,
+   "source_ids": [],
+   "topic": ""
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "haru",
+   "text": "みなさんおはようございます！あさイチ ポプラジの時間です。ハルです。",
+   "reading": "みなさんおはようございます!あさイチ ポプラジの時間です。ハルです。",
+   "emotion": "excited",
+   "chapter": 0,
+   "start": 1.44,
+   "end": 6.74
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラです！12月25日 金曜日、朝のおともに今日の気になるニュースをお届けします！",
+   "reading": "ソラです!12月25日 金曜日、朝のおともに今日の気になるニュースをお届けします!",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 7.02,
+   "end": 13.88
+  },
+  {
+   "speaker": "haru",
+   "text": "今日は東京周辺の美術イベント、生成AI、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "reading": "今日は東京周辺の美術イベント、生成エーアイ、クラウド、開発技術、データサイエンスから、11本のニュースを紹介します。",
+   "emotion": "neutral",
+   "chapter": 0,
+   "start": 14.16,
+   "end": 23.94
+  },
+  {
+   "speaker": "haru",
+   "text": "まずは東京周辺の美術イベントの話題です。au Webポータルから。「企画展「銅版画家・駒井哲郎 掌上にひろがる星座のように」が2027年1月31日まで、用賀『世田谷美術館』で開催中」。",
+   "reading": "まずは東京周辺の美術イベントの話題です。au Webポータルから。企画展銅版画家・駒井哲郎 掌上にひろがる星座のようにが2027年1月31日まで、用賀世田谷美術館で開催中。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 25.23,
+   "end": 40.94
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 41.22,
+   "end": 43.91
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 1,
+   "start": 44.19,
+   "end": 48.43
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 1,
+   "start": 48.71,
+   "end": 54.79
+  },
+  {
+   "speaker": "haru",
+   "text": "それから生成AIの話題です。Newscast.jpから。「AIコーディングアシスタント市場、2035年に507億6100万米ドル規模へ拡大、CAGR 20.3％…」。",
+   "reading": "それから生成エーアイの話題です。Newscast.jpから。エーアイコーディングアシスタント市場、2035年に507億6100万米ドル規模へ拡大、シーエージーアール 20.3%...。",
+   "emotion": "thinking",
+   "chapter": 2,
+   "start": 56.08,
+   "end": 72.64
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 2,
+   "start": 72.92,
+   "end": 76.0
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 2,
+   "start": 76.28,
+   "end": 79.58
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 2,
+   "start": 79.86,
+   "end": 85.94
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはクラウドの話題です。ScanNetSecurityから。「法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認」。",
+   "reading": "続いてはクラウドの話題です。ScanNetSecurityから。法人向け集計サービスアタボー5 on アジュール顧客2社でアイアイエスの脆弱性を突いた不正アクセスとランサムウェア侵入を確認。",
+   "emotion": "neutral",
+   "chapter": 3,
+   "start": 87.23,
+   "end": 100.57
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 3,
+   "start": 100.85,
+   "end": 102.97
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 3,
+   "start": 103.25,
+   "end": 106.29
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 3,
+   "start": 106.57,
+   "end": 114.47
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は開発技術の話題です。ai.freelance-job.comから。「GitHubのコメント欄に「偽バグ修正コマンド」を仕込む攻撃が確認 — AIエージェントが正規の解決策と誤認し…」。",
+   "reading": "お次は開発技術の話題です。エーアイ.freelance-job.comから。ギットハブのコメント欄に偽バグ修正コマンドを仕込む攻撃が確認 — エーアイエージェントが正規の解決策と誤認し...。",
+   "emotion": "thinking",
+   "chapter": 4,
+   "start": 115.76,
+   "end": 131.11
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 4,
+   "start": 131.39,
+   "end": 133.51
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 4,
+   "start": 133.79,
+   "end": 136.83
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 4,
+   "start": 137.11,
+   "end": 143.19
+  },
+  {
+   "speaker": "haru",
+   "text": "続いてはデータサイエンスの話題です。Pasquale Pillitteriから。「Python機械学習の実践ガイド、最初のモデルを作って評価する」。",
+   "reading": "続いてはデータサイエンスの話題です。Pasquale Pillitteriから。パイソン機械学習の実践ガイド、最初のモデルを作って評価する。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 144.48,
+   "end": 153.88
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 5,
+   "start": 154.16,
+   "end": 156.28
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 5,
+   "start": 156.56,
+   "end": 159.86
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 5,
+   "start": 160.14,
+   "end": 166.22
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。「写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催」。",
+   "reading": "お次は東京周辺の美術イベントの話題です。ウォーカープラスから。写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催。",
+   "emotion": "neutral",
+   "chapter": 6,
+   "start": 167.51,
+   "end": 179.41
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 6,
+   "start": 179.69,
+   "end": 181.59
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 6,
+   "start": 181.87,
+   "end": 186.11
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 6,
+   "start": 186.39,
+   "end": 194.29
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は生成AIの話題です。ai.freelance-job.comから。「「パラメータ数の呪縛」を超えるか — 清華大学発のLLM「GLM-5.4」が新アーキテクチャで2〜3兆パラメータ相当の性能を主張」。",
+   "reading": "お次は生成エーアイの話題です。エーアイ.freelance-job.comから。パラメータ数の呪縛を超えるか — 清華大学発のエルエルエムジーエルエム-5.4が新アーキテクチャで2ー3兆パラメータ相当の性能を主張。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 195.58,
+   "end": 211.69
+  },
+  {
+   "speaker": "sora",
+   "text": "ふむふむ、詳しく聞きたいです！",
+   "reading": "ふむふむ、詳しく聞きたいです!",
+   "emotion": "excited",
+   "chapter": 7,
+   "start": 211.97,
+   "end": 214.09
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 7,
+   "start": 214.37,
+   "end": 217.41
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 7,
+   "start": 217.69,
+   "end": 223.77
+  },
+  {
+   "speaker": "haru",
+   "text": "続いては開発技術の話題です。合同会社ロケットボーイズから。「pnpmに認証トークン窃取の脆弱性、PoC公開 GitHubやnpmのCI/CD環境から機密情報が外部送信される恐れ」。",
+   "reading": "続いては開発技術の話題です。合同会社ロケットボーイズから。pnpmに認証トークン窃取の脆弱性、ピーオーシー公開 ギットハブやnpmのシーアイ/シーディー環境から機密情報が外部送信される恐れ。",
+   "emotion": "neutral",
+   "chapter": 8,
+   "start": 225.06,
+   "end": 240.25
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 240.53,
+   "end": 243.22
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 8,
+   "start": 243.5,
+   "end": 246.8
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 8,
+   "start": 247.08,
+   "end": 254.98
+  },
+  {
+   "speaker": "haru",
+   "text": "それから東京周辺の美術イベントの話題です。ｄメニューニュースから。「生命あふれる29演目37公演 来年4〜5月「川崎・しんゆり芸術祭」 音楽や演劇「堪能して」」。",
+   "reading": "それから東京周辺の美術イベントの話題です。dメニューニュースから。生命あふれる29演目37公演 来年4ー5月川崎・しんゆり芸術祭 音楽や演劇堪能して。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 256.27,
+   "end": 270.36
+  },
+  {
+   "speaker": "sora",
+   "text": "なるほど、朝から興味深い話題ですね。",
+   "reading": "なるほど、朝から興味深い話題ですね。",
+   "emotion": "thinking",
+   "chapter": 9,
+   "start": 270.64,
+   "end": 273.72
+  },
+  {
+   "speaker": "sora",
+   "text": "これって、僕たちの生活や仕事にはどう関わってきそうですか？",
+   "reading": "これって、僕たちの生活や仕事にはどう関わってきそうですか?",
+   "emotion": "question",
+   "chapter": 9,
+   "start": 274.0,
+   "end": 278.24
+  },
+  {
+   "speaker": "haru",
+   "text": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "reading": "見出しを見る限り、東京周辺の美術イベントの分野ではちょっと注目の動きですね。続報にも注目したいところです。",
+   "emotion": "neutral",
+   "chapter": 9,
+   "start": 278.52,
+   "end": 286.91
+  },
+  {
+   "speaker": "haru",
+   "text": "お次は、ウォーカープラスから。「夏休み最後の思い出づくりに！日本最大級のおでかけ情報サイトが選ぶ東京の漫画＆アニメ＆ゲーム展覧会4選」。",
+   "reading": "お次は、ウォーカープラスから。夏休み最後の思い出づくりに!日本最大級のおでかけ情報サイトが選ぶ東京の漫画&アニメ&ゲーム展覧会4選。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 288.2,
+   "end": 299.39
+  },
+  {
+   "speaker": "sora",
+   "text": "おお、それは気になりますね。",
+   "reading": "おお、それは気になりますね。",
+   "emotion": "excited",
+   "chapter": 10,
+   "start": 299.67,
+   "end": 301.57
+  },
+  {
+   "speaker": "sora",
+   "text": "ちなみに、これってどれくらい話題になってるんですか？",
+   "reading": "ちなみに、これってどれくらい話題になってるんですか?",
+   "emotion": "question",
+   "chapter": 10,
+   "start": 301.85,
+   "end": 305.15
+  },
+  {
+   "speaker": "haru",
+   "text": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "reading": "ここから先は推測になっちゃうので、詳しくは元の記事で確かめてもらうのが一番ですね。",
+   "emotion": "neutral",
+   "chapter": 10,
+   "start": 305.43,
+   "end": 311.51
+  },
+  {
+   "speaker": "haru",
+   "text": "最後は、にじめんから。「アニメ『ゴールデンカムイ』初の展覧会が東京・札幌で開催決定！尾形の銃口から紙吹雪が舞う描き下ろしも」。",
+   "reading": "最後は、にじめんから。アニメゴールデンカムイ初の展覧会が東京・札幌で開催決定!尾形の銃口から紙吹雪が舞う描き下ろしも。",
+   "emotion": "neutral",
+   "chapter": 11,
+   "start": 312.8,
+   "end": 323.18
+  },
+  {
+   "speaker": "sora",
+   "text": "ええっ、もうそんな段階なんですか！",
+   "reading": "ええっ、もうそんな段階なんですか!",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 323.46,
+   "end": 326.15
+  },
+  {
+   "speaker": "sora",
+   "text": "ハルさん的には、どこがポイントだと思います？",
+   "reading": "ハルさん的には、どこがポイントだと思います?",
+   "emotion": "question",
+   "chapter": 11,
+   "start": 326.43,
+   "end": 329.47
+  },
+  {
+   "speaker": "haru",
+   "text": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "reading": "記事の説明だけだと詳しいところまでは分からないので、気になる人はアプリのリンクから元の記事をチェックしてみてください。",
+   "emotion": "calm",
+   "chapter": 11,
+   "start": 329.75,
+   "end": 337.65
+  },
+  {
+   "speaker": "sora",
+   "text": "今日もいろんなニュースがありましたね！",
+   "reading": "今日もいろんなニュースがありましたね!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 338.94,
+   "end": 340.76
+  },
+  {
+   "speaker": "haru",
+   "text": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "reading": "気になった記事は、アプリのニュースカードから元の記事を読めます。",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 341.04,
+   "end": 345.22
+  },
+  {
+   "speaker": "sora",
+   "text": "それでは今日も一日、いってらっしゃい！",
+   "reading": "それでは今日も一日、いってらっしゃい!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 345.5,
+   "end": 347.99
+  },
+  {
+   "speaker": "haru",
+   "text": "あさイチ ポプラジ、お相手はハルと、",
+   "reading": "あさイチ ポプラジ、お相手はハルと、",
+   "emotion": "neutral",
+   "chapter": 12,
+   "start": 348.27,
+   "end": 351.56
+  },
+  {
+   "speaker": "sora",
+   "text": "ソラでした！また明日〜！",
+   "reading": "ソラでした!また明日ー!",
+   "emotion": "excited",
+   "chapter": 12,
+   "start": 351.84,
+   "end": 353.5
+  }
+ ],
+ "sources": [
+  {
+   "id": "n50fae859",
+   "title": "企画展「銅版画家・駒井哲郎 掌上にひろがる星座のように」が2027年1月31日まで、用賀『世田谷美術館』で開催中",
+   "source": "au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qbFB2UWNqYkNFZ0I5YVdFbHYwX0d1S2VSLXJFY3JieWFvZDhVZkRtZ1RybkVnSkRQQ2J6TG44TUt4cVQ4Q3BGYzFINDJwM001R3psaXRmZVkzV2hvN0I1MTdQWTZiWUlrZGRpQjdn?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-24T18:23:34+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "nc9e37655",
+   "title": "AIコーディングアシスタント市場、2035年に507億6100万米ドル規模へ拡大、CAGR 20.3％、生成AI・大規模言語モデル（LLM）・自律型AIエージェントの進化がソフトウェア開発の生産性とコード自動生成を加速",
+   "source": "Newscast.jp",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90ZHFNVGpydm4yTFRfbVBjWThDM2g5MFJMMUp5QmR3elhxUFhFbXI2RGVrSWlka1NNUHhfQ2dWZ2txU3FveElV?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-24T09:30:00+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "ne2e4694b",
+   "title": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認",
+   "source": "ScanNetSecurity",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTcENRMmlmQlk0NWFDMGx6empvV2x4YU5NQmdyUjB5QjgtVC01WWpESERlWVZBbEhkWmFwYmhxb1hJd1hqOF9xLWhKT3o4dGtxZUtHOEZFdjR6dGRhb1ZibXgtVUR6NzhjSEFqaQ?oc=5",
+   "topic": "クラウド",
+   "published_at": "2026-12-25T08:05:26+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n80675cd1",
+   "title": "GitHubのコメント欄に「偽バグ修正コマンド」を仕込む攻撃が確認 — AIエージェントが正規の解決策と誤認し、マルウェアをインストールさせる",
+   "source": "ai.freelance-job.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhMmJIVDhjSkpWZGE5d0JyRE4zVlQyY0dDWUE5TkxwekEyTE9XNGhxajlGWjF3cnZtbmZWMHN5YmJWTmktNm5MY1hWRkg2TjBBRGNmNlcyd3BuTE9sVVJ3MDAtd2toTEYydEVTRlBn?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-25T08:38:05+09:00",
+   "related": [
+    "GitHub上の偽パッチがAIを騙してマルウェアを拡散させる。（Vietnam.vn）"
+   ],
+   "notes": []
+  },
+  {
+   "id": "nad76b72d",
+   "title": "Python機械学習の実践ガイド、最初のモデルを作って評価する",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGxJV2IxTWN5NXFfSkR6NzZETFY3emZ6QzNYcHBYTkFja2FJMmZIcERlckJRR0g2RjFEYjVySzFMcVhtQkRfUG9RQWZzZjdMQmlRMjhoUXF5Sk5veFpzUDBtS0YtTVpvVHdGQk8tY3dmNzF5a2cwMEkzVmdBNEtXTGRISW8tNnM?oc=5",
+   "topic": "データサイエンス",
+   "published_at": "2026-12-24T22:22:22+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n270fdbfe",
+   "title": "写真家ユージン・スミスの生誕100周年を回顧する写真展が東京都写真美術館で開催",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NGdUbUxQV0xNMXRhZFI3WnNiNHBNUU5haHZjbGFfRklmUV9IcUlvMXVNX0d6a2RPNjBfQUhxUkJyZF9RYzlHNXB5dGVWVlBzNWpIb2ZEU0MxTXdvNlJUeWV5d2tORXNYSlE?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-24T11:12:07+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n6e23ebc4",
+   "title": "「パラメータ数の呪縛」を超えるか — 清華大学発のLLM「GLM-5.4」が新アーキテクチャで2〜3兆パラメータ相当の性能を主張",
+   "source": "ai.freelance-job.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZdEFuTGtkbmZkenE2RmpVbkwwZWoxR2tvc1VBbkdfOGQ5WjNpTGpkVW1rOVZHbUVNRkMtSzdVTkxhV3dHbTBrZHM0Qk01dk9SZ0ZjWUNTVlpNZWYtSFIzSzd6bkVWZDBzNXV5d3Jn?oc=5",
+   "topic": "生成AI",
+   "published_at": "2026-12-25T08:38:22+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "ncbe7eb79",
+   "title": "pnpmに認証トークン窃取の脆弱性、PoC公開 GitHubやnpmのCI/CD環境から機密情報が外部送信される恐れ",
+   "source": "合同会社ロケットボーイズ",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmN5a0doam1IWTlJOWxfdV9LQTNmWkZLMnNVMEhMTDRaUk1DeHlvdEtlYzVad0RsWWtuWVMtYlpHUUlZcC1neE9OS1BNUjhTLVZxblFvOG9JSW5SLS04Z1VrSnRKM1Uwem1CdThuZDFIcF8wb0l4M3pHU09qRldWanNpakw3ZGpxMWlNYnlYM1dOZExqMGZsd2c2WUt3NlE4YXl0VmZ3?oc=5",
+   "topic": "開発技術",
+   "published_at": "2026-12-25T07:00:00+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n472a9270",
+   "title": "生命あふれる29演目37公演 来年4〜5月「川崎・しんゆり芸術祭」 音楽や演劇「堪能して」",
+   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKa29ObkhLU3E5ZFc4MXptUkFHNkRuR3lyWnY0QThiOW5IWk11dDRhN3N2Uy1QT0FvZU1lX09GQUduMTlETmI2WFNLaXhlN3VJWkNhX3NIMXhDT2tscVpqdm95VmxPVEQtM2F6cm53blBOeXPSAXhBVV95cUxNMC04THBsWElac2JpZWFaOHh3T1lYaDlZUXM1THBvTlVxSTEtMGhkTnM5TkRUaXFmLThzRHBWQlBZT0RDRHloS0pwbTFWUTNvcDBxLWVwT2k3cWM0bklWNjJHRVczcVA1aEMwcTFjRHc5M3NrNThxQ0w?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-25T07:37:23+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n3ca482d4",
+   "title": "夏休み最後の思い出づくりに！日本最大級のおでかけ情報サイトが選ぶ東京の漫画＆アニメ＆ゲーム展覧会4選",
+   "source": "ウォーカープラス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1URTZoTUNOTkVHZUtZazZPZDZlWGNZQWVTRHdFalhia1BVVTJob0dib25fY3ZBQWtCZS00WXgyakVSUk9qWkJNQ3Z0N1FXOVlsclZxLXhWbGFTMEI1NjZfMUs2aXhpa1BSaFE?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-25T06:12:00+09:00",
+   "related": [],
+   "notes": []
+  },
+  {
+   "id": "n79c001e4",
+   "title": "アニメ『ゴールデンカムイ』初の展覧会が東京・札幌で開催決定！尾形の銃口から紙吹雪が舞う描き下ろしも",
+   "source": "にじめん",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aS2RQZlFmaUVGU3kydnlWbUtjUlhHXzNoVENiYVlzTFpyZjlzaEJPNXJkdkZuTUJQc2NZb2dkNlRpTjZwbmhkTW1TVlZTWHlZSGdWMXZGSHBhUQ?oc=5",
+   "topic": "東京周辺の美術イベント",
+   "published_at": "2026-12-24T23:56:34+09:00",
+   "related": [],
+   "notes": []
+  }
+ ],
+ "readings": [],
+ "qa": {
+  "warnings": []
+ }
+}
